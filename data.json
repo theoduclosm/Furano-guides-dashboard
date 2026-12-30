@@ -1,14 +1,14 @@
 {
  "date": "2026-12-30",
  "issued": "06:12",
- "checked": "14:54",
+ "checked": "16:58",
  "headline": "Cold and windy from the northwest",
- "brief": "Key lifts are running at Furano, Tomamu, Sahoro and Asahidake. Kurodake is stopped by wind. Largest new snow reported: Kamui, 10 cm.",
+ "brief": "Main lifts have finished for the day. Key lifts were running today at Furano, Tomamu, Sahoro and Asahidake. Kurodake was stopped by strong wind. Largest new snow reported: Kamui, 10 cm.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
-   "call": "GO",
+   "call": "NONE",
    "why": "Ropeway and Romance 3 are running.",
    "lifts": [
     {
@@ -189,8 +189,8 @@
   {
    "id": "tomamu",
    "name": "Tomamu",
-   "call": "GO",
-   "why": "Gondola and Powder Express are both running, but wind could still stop either one.",
+   "call": "NONE",
+   "why": "Gondola and Powder Express were running today.",
    "lifts": [
     {
      "n": "Unkai Gondola",
@@ -323,7 +323,7 @@
    },
    "tonight": -18,
    "freezing": "Below base",
-   "watch": "Fairly strong wind at the resort. Ridge wind is clearly stronger than yesterday, so holds are possible later. Romance chair is closed all day for mechanical work.",
+   "watch": "Fairly strong wind at the resort. Romance chair is closed all day for mechanical work.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -350,7 +350,7 @@
   {
    "id": "sahoro",
    "name": "Sahoro",
-   "call": "GO",
+   "call": "NONE",
    "why": "Gondola is running.",
    "lifts": [
     {
@@ -515,14 +515,14 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "14:54"
+    "at": "16:58"
    }
   },
   {
    "id": "asahidake",
    "name": "Asahidake",
-   "call": "GO",
-   "why": "Ropeway is running, but strong wind could stop it again.",
+   "call": "NONE",
+   "why": "Ropeway was running today, from about 10:30.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -535,7 +535,7 @@
     "depth": "175 cm",
     "today": "3–8 cm",
     "tomorrow": "3–9 cm",
-    "town": "7 cm",
+    "town": "6 cm",
     "townName": "Biei",
     "new24src": null,
     "new24at": null
@@ -630,7 +630,7 @@
    },
    "tonight": -21,
    "freezing": "Below base",
-   "watch": "At 14:00 the top had 50 km/h wind, −19° and poor visibility. Wind is no longer dropping, so new holds are possible. Last ropeway down is 15:40.",
+   "watch": "Ropeway has finished for the day. At 14:00 the top had 50 km/h wind, −19° and poor visibility. First ropeway up tomorrow is 09:00.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -655,13 +655,13 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "14:54"
+    "at": "16:58"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
-   "call": "OK",
+   "call": "NONE",
    "why": "Gondola is running. Chair 5 is closed today.",
    "lifts": [
     {
@@ -836,7 +836,7 @@
     "depth": "290 cm",
     "today": "2–6 cm",
     "tomorrow": "3–7 cm",
-    "town": "2 cm",
+    "town": "3 cm",
     "townName": "Sounkyo",
     "new24src": "resort",
     "new24at": "07:00"
@@ -1117,7 +1117,7 @@
     "depth": null,
     "today": "1–4 cm",
     "tomorrow": "2–6 cm",
-    "town": "9–11 cm",
+    "town": "9–14 cm",
     "townName": "nearby towns",
     "new24src": null,
     "new24at": null
@@ -1209,7 +1209,7 @@
    "ridgeWind": null,
    "tonight": -17,
    "freezing": "Below base",
-   "watch": "9 to 11 cm of new snow measured in the nearby towns. Gusts to 58 km/h in the afternoon.",
+   "watch": "9 to 14 cm of new snow measured in the nearby towns. Gusts to 58 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Critical warming",
@@ -1227,7 +1227,7 @@
   {
    "id": "minamifurano",
    "name": "Minamifurano",
-   "call": "NO GO",
+   "call": "NONE",
    "why": "Not open yet. The Dec 26 opening was postponed for an equipment inspection, and no new date is published.",
    "lifts": [
     {
@@ -1339,7 +1339,7 @@
    "updates": [],
    "status": {
     "k": "confirmed",
-    "at": "14:54"
+    "at": "16:58"
    }
   },
   {
@@ -1353,7 +1353,7 @@
     "depth": null,
     "today": "2–6 cm",
     "tomorrow": "4–9 cm",
-    "town": "7 cm",
+    "town": "6 cm",
     "townName": "Biei",
     "new24src": null,
     "new24at": null
