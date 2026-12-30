@@ -1,59 +1,59 @@
 {
  "date": "2026-12-30",
  "issued": "06:12",
- "checked": "08:21",
- "headline": "Furano first, high ropeways hit by wind",
- "brief": "Cold and windy from the northwest. Kurodake is stopped by strong wind and Asahidake may not open on time. Fresh snow is best at Kamui, with a little at Furano.",
+ "checked": "09:13",
+ "headline": "Furano first, Asahidake on hold for wind",
+ "brief": "Cold and windy from the northwest. Furano, Tomamu and Sahoro have their key lifts running. Asahidake and Kurodake are stopped. Fresh snow is best at Kamui, with a little at Furano.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": "GO",
-   "why": "Ropeway and Romance 3 are expected to open. Downhill 1 quad plus Romance 2 is the backup if the ropeway stops.",
+   "why": "Ropeway and Romance 3 are running. Downhill 1 quad plus Romance 2 is the backup if the ropeway stops.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Romance 3",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Downhill 1 quad",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Romance 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Kitanomine Gondola",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Kitanomine quad",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Kitanomine Romance 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Prince Romance",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Link lift",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -168,8 +168,12 @@
      "text": "Upper mountain, building today. Mainly E to SE aspects. Light new snow with a long spell of W to NW wind."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "09:13",
+     "text": "Ropeway, Romance 3 and all other main lifts running."
+    },
     {
      "time": "08:14",
      "text": "5 cm of new snow at top and base. All main lifts still planned."
@@ -180,26 +184,26 @@
    "id": "tomamu",
    "name": "Tomamu",
    "call": "GO",
-   "why": "Gondola and Powder Express are expected to open, but wind could stop either one.",
+   "why": "Gondola and Powder Express are both running, but wind could still stop either one.",
    "lifts": [
     {
      "n": "Unkai Gondola",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Powder Express",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Tomamu Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Tower Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -209,7 +213,7 @@
     },
     {
      "n": "Nipo",
-     "s": "plan",
+     "s": "run",
      "key": false
     }
    ],
@@ -311,7 +315,7 @@
    },
    "tonight": -18,
    "freezing": "Below base",
-   "watch": "The resort warns of rising wind. Ridge wind is clearly stronger than yesterday, so confirm both lifts before driving.",
+   "watch": "Fairly strong wind at the resort. Ridge wind is clearly stronger than yesterday, so holds are possible later. Romance chair is closed all day for mechanical work.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -319,8 +323,12 @@
      "text": "Upper mountain. Mainly E to SE aspects. Little new snow, but strong W to NW wind all day."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "09:13",
+     "text": "Gondola and Powder Express running. Romance chair closed all day, mechanical work."
+    },
     {
      "time": "08:14",
      "text": "Romance chair closed. Gondola and Powder Express still planned."
@@ -331,36 +339,36 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": "GO",
-   "why": "Gondola is expected to open.",
+   "why": "Gondola is running.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Lift 1",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 6 pair",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 7",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -379,7 +387,7 @@
     "depth": "120 / 80 cm",
     "today": "0–1 cm",
     "tomorrow": "3–6 cm",
-    "town": "0 cm",
+    "town": "1 cm",
     "townName": "Shintoku"
    },
    "levels": [
@@ -462,7 +470,7 @@
     null
    ],
    "visibility": [
-    "Moderate",
+    "Poor",
     "Good",
     "Moderate"
    ],
@@ -472,7 +480,7 @@
    },
    "tonight": -19,
    "freezing": "Below base",
-   "watch": "Best visibility of the day, but almost no new snow. Gusts to 61 km/h from midday could slow or stop the gondola.",
+   "watch": "Poor visibility this morning in snow and wind, and drifts on part of North Avenue. Gusts to 61 km/h from midday could slow or stop the gondola.",
    "alerts": [
     {
      "type": "Clear cold night",
@@ -480,18 +488,23 @@
      "text": "Surface hoar or near-surface facets possible from the night of Dec 27 to 28. Lightly covered so far. Wind-drifted snow could bury it today."
     }
    ],
-   "expected": true,
-   "updates": []
+   "expected": false,
+   "updates": [
+    {
+     "time": "09:13",
+     "text": "Gondola running. Lift 8 due at 09:30. Poor visibility in snow and wind."
+    }
+   ]
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": "OK",
-   "why": "Gondola is due at 09:00. Chair 5 is closed today.",
+   "why": "Gondola is running. Chair 5 is closed today.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
@@ -501,12 +514,12 @@
     },
     {
      "n": "Lift 1",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -516,7 +529,7 @@
     },
     {
      "n": "Lift 4",
-     "s": "plan",
+     "s": "run",
      "key": false
     }
    ],
@@ -617,8 +630,12 @@
    "freezing": "Below base",
    "watch": "The lower, less windy backup if wind stops the big lifts, though gusts still reach 58 km/h at the top. Many advanced and off-piste runs are closed today for lack of snow.",
    "alerts": [],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "09:13",
+     "text": "Gondola and Lifts 1, 2 and 4 running. Lift 3 due at 09:15."
+    },
     {
      "time": "08:14",
      "text": "10 cm of new snow. Gondola due at 09:00, Chair 5 closed."
@@ -629,11 +646,11 @@
    "id": "asahidake",
    "name": "Asahidake",
    "call": "WAIT",
-   "why": "The ropeway is still due at 09:00, but wind at the top is already 65 km/h, so a delay or hold is likely.",
+   "why": "The ropeway did not open at 09:00. It is on hold because of the weather, probably the wind.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "plan",
+     "s": "hold",
      "key": true
     }
    ],
@@ -735,7 +752,7 @@
    },
    "tonight": -21,
    "freezing": "Below base",
-   "watch": "At 08:00 the top had 65 km/h wind, −20° and poor visibility. Confirm the ropeway before driving.",
+   "watch": "At 09:00 the top had 58 km/h wind, −20° and poor visibility. No restart time given.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -745,6 +762,10 @@
    ],
    "expected": false,
    "updates": [
+    {
+     "time": "09:13",
+     "text": "Ropeway on hold, probably wind. 58 km/h at the top."
+    },
     {
      "time": "08:14",
      "text": "Wind 65 km/h at the top. Ropeway still due at 09:00, but a hold is likely."
@@ -886,26 +907,26 @@
    "id": "pippu",
    "name": "Pippu",
    "call": "NONE",
-   "why": "Main lifts are expected to open.",
+   "why": "All four lifts are running.",
    "lifts": [
     {
      "n": "Lift 2A",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 2B",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Rope lift",
-     "s": "unk",
+     "s": "run",
      "key": false
     }
    ],
@@ -1004,7 +1025,7 @@
    "ridgeWind": null,
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "Light snow on and off, with gusts to 54 km/h in the afternoon.",
+   "watch": "Upper parts of two runs and the ungroomed expert run are closed. Light snow on and off, with gusts to 54 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Critical warming",
@@ -1012,8 +1033,13 @@
      "text": "Fast warming tomorrow, from about −16° tonight to near −5° by tomorrow evening."
     }
    ],
-   "expected": true,
-   "updates": []
+   "expected": false,
+   "updates": [
+    {
+     "time": "09:13",
+     "text": "Lifts 2A, 2B, 6 and the rope lift running."
+    }
+   ]
   },
   {
    "id": "kamoi",
