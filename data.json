@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "issued": "06:12",
- "checked": "11:55",
+ "checked": "14:54",
  "headline": "Furano first, Asahidake now open",
  "brief": "Cold and windy from the northwest. Furano, Tomamu, Sahoro and Asahidake have their key lifts running. Kurodake is stopped. Fresh snow is best at Kamui, with a little at Furano.",
  "resorts": [
@@ -67,7 +67,7 @@
     "depth": "120 / 80 cm",
     "today": "0–2 cm",
     "tomorrow": "4–8 cm",
-    "town": "1 cm",
+    "town": "3 cm",
     "townName": "Furano town"
    },
    "levels": [
@@ -480,7 +480,7 @@
    },
    "tonight": -19,
    "freezing": "Below base",
-   "watch": "Lift 8 is running slowly because of strong wind. Poor visibility in snow and wind, and drifts on part of North Avenue. Gusts to 61 km/h from midday could slow or stop the gondola.",
+   "watch": "Wind has eased and Lift 8 is back to normal speed since 12:00. Visibility was poor in the morning snow and wind, and there are drifts on part of North Avenue.",
    "alerts": [
     {
      "type": "Clear cold night",
@@ -610,7 +610,7 @@
    },
    "tonight": -21,
    "freezing": "Below base",
-   "watch": "At 10:00 the top had 50 km/h wind, −20° and poor visibility. Wind is easing slowly but new holds are possible.",
+   "watch": "At 14:00 the top had 50 km/h wind, −19° and poor visibility. Wind is no longer dropping, so new holds are possible. Last ropeway down is 15:40.",
    "alerts": [
     {
      "type": "Wind slab",
