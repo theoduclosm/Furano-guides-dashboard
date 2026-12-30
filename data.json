@@ -2,14 +2,14 @@
  "date": "2026-12-30",
  "issued": "06:12",
  "checked": "14:54",
- "headline": "Furano first, Asahidake now open",
- "brief": "Cold and windy from the northwest. Furano, Tomamu, Sahoro and Asahidake have their key lifts running. Kurodake is stopped. Fresh snow is best at Kamui, with a little at Furano.",
+ "headline": "Cold and windy from the northwest",
+ "brief": "Key lifts are running at Furano, Tomamu, Sahoro and Asahidake. Kurodake is stopped by wind. Largest new snow reported: Kamui, 10 cm.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": "GO",
-   "why": "Ropeway and Romance 3 are running. Downhill 1 quad plus Romance 2 is the backup if the ropeway stops.",
+   "why": "Ropeway and Romance 3 are running.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -792,7 +792,7 @@
    "ridgeWind": null,
    "tonight": -17,
    "freezing": "Below base",
-   "watch": "The lower, less windy backup if wind stops the big lifts, though gusts still reach 58 km/h at the top. Many advanced and off-piste runs are closed today for lack of snow.",
+   "watch": "Gusts to 58 km/h at the top. Many advanced and off-piste runs are closed today for lack of snow.",
    "alerts": [],
    "expected": false,
    "updates": [
@@ -1099,7 +1099,7 @@
    "id": "kamoi",
    "name": "Kamoi",
    "call": "NONE",
-   "why": "Lift status is not known. Call before driving.",
+   "why": "The resort does not publish lift status.",
    "lifts": [
     {
      "n": "Lift 1",
@@ -1209,7 +1209,7 @@
    "ridgeWind": null,
    "tonight": -17,
    "freezing": "Below base",
-   "watch": "Good fresh snow in the nearby towns. Gusts to 58 km/h in the afternoon.",
+   "watch": "9 to 11 cm of new snow measured in the nearby towns. Gusts to 58 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Critical warming",
@@ -1228,7 +1228,7 @@
    "id": "minamifurano",
    "name": "Minamifurano",
    "call": "NO GO",
-   "why": "Not open yet: equipment inspection, no opening date.",
+   "why": "Not open yet. The Dec 26 opening was postponed for an equipment inspection, and no new date is published.",
    "lifts": [
     {
      "n": "All lifts",
