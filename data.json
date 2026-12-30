@@ -1,59 +1,59 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "issued": "06:12",
- "checked": "16:58",
- "headline": "Cold and windy from the northwest",
- "brief": "Main lifts have finished for the day. Key lifts were running today at Furano, Tomamu, Sahoro and Asahidake. Kurodake was stopped by strong wind. Largest new snow reported: Kamui, 10 cm.",
+ "checked": "06:12",
+ "headline": "Cold start, warming with SE wind",
+ "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Little new snow overnight. Light snow is expected from the afternoon, with more tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "Ropeway and Romance 3 are running.",
+   "why": "Ropeway and Romance 3 are expected to run, from 08:30 and 09:00.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "run",
+     "s": "plan",
      "key": true
     },
     {
      "n": "Romance 3",
-     "s": "run",
+     "s": "plan",
      "key": true
     },
     {
      "n": "Downhill 1 quad",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Romance 2",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Kitanomine Gondola",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Kitanomine quad",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Kitanomine Romance 2",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Prince Romance",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Link lift",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
@@ -63,14 +63,15 @@
     }
    ],
    "snow": {
-    "new24": "5 cm",
+    "new24": "1–3 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": "120 / 80 cm",
-    "today": "0–2 cm",
-    "tomorrow": "4–8 cm",
-    "town": "3 cm",
+    "today": "3–8 cm",
+    "tomorrow": "8–16 cm",
+    "town": "2 cm",
     "townName": "Furano town",
-    "new24src": "resort",
-    "new24at": "08:14"
+    "depthNote": "Dec 30"
    },
    "levels": [
     {
@@ -78,22 +79,22 @@
      "m": 1061,
      "h": [
       {
-       "t": -15,
-       "dir": "WNW",
-       "w": 18,
-       "g": 50
+       "t": -17,
+       "dir": "SSE",
+       "w": 6,
+       "g": 21
       },
       {
-       "t": -14,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "t": -12,
+       "dir": "SSE",
+       "w": 8,
+       "g": 29
       },
       {
-       "t": -14,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -9,
+       "dir": "SE",
+       "w": 11,
+       "g": 42
       }
      ]
     },
@@ -102,22 +103,22 @@
      "m": 657,
      "h": [
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 18,
-       "g": 50
+       "t": -14,
+       "dir": "S",
+       "w": 6,
+       "g": 19
       },
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "t": -9,
+       "dir": "SSE",
+       "w": 8,
+       "g": 29
       },
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -7,
+       "dir": "SE",
+       "w": 11,
+       "g": 42
       }
      ]
     },
@@ -126,183 +127,22 @@
      "m": 235,
      "h": [
       {
-       "t": -9,
-       "dir": "NW",
-       "w": 7,
-       "g": 29
-      },
-      {
-       "t": -7,
-       "dir": "NW",
-       "w": 11,
-       "g": 43
-      },
-      {
-       "t": -8,
-       "dir": "NW",
-       "w": 11,
-       "g": 43
-      }
-     ]
-    }
-   ],
-   "cloudBase": [
-    950,
-    null,
-    1000
-   ],
-   "visibility": [
-    "Poor",
-    "Moderate",
-    "Poor"
-   ],
-   "ridgeWind": {
-    "day": "29–54",
-    "night": "14–50"
-   },
-   "tonight": -19,
-   "freezing": "Below base",
-   "watch": "Wind is stronger than on the last two days, with gusts to 61 km/h in the afternoon. Ropeway holds are possible. Best light around midday.",
-   "alerts": [
-    {
-     "type": "Wind slab",
-     "level": "Watch",
-     "text": "Upper mountain, building today. Mainly E to SE aspects. Light new snow with a long spell of W to NW wind."
-    }
-   ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:13",
-     "text": "Ropeway, Romance 3 and all other main lifts running."
-    },
-    {
-     "time": "08:14",
-     "text": "5 cm of new snow at top and base. All main lifts still planned."
-    }
-   ],
-   "status": {
-    "k": "confirmed",
-    "at": "14:54"
-   }
-  },
-  {
-   "id": "tomamu",
-   "name": "Tomamu",
-   "call": null,
-   "why": "Gondola and Powder Express were running today.",
-   "lifts": [
-    {
-     "n": "Unkai Gondola",
-     "s": "run",
-     "key": true
-    },
-    {
-     "n": "Powder Express",
-     "s": "run",
-     "key": true
-    },
-    {
-     "n": "Tomamu Express",
-     "s": "run",
-     "key": false
-    },
-    {
-     "n": "Tower Express",
-     "s": "run",
-     "key": false
-    },
-    {
-     "n": "Romance",
-     "s": "shut",
-     "key": false
-    },
-    {
-     "n": "Nipo",
-     "s": "run",
-     "key": false
-    }
-   ],
-   "snow": {
-    "new24": "2 cm",
-    "depth": "90 / 55 cm",
-    "today": "0–2 cm",
-    "tomorrow": "3–8 cm",
-    "town": "6 cm",
-    "townName": "Shimukappu",
-    "new24src": "resort",
-    "new24at": "09:07"
-   },
-   "levels": [
-    {
-     "name": "Top",
-     "m": 1171,
-     "h": [
-      {
-       "t": -16,
-       "dir": "W",
-       "w": 18,
-       "g": 50
-      },
-      {
-       "t": -14,
-       "dir": "WNW",
-       "w": 29,
-       "g": 58
-      },
-      {
-       "t": -15,
-       "dir": "WNW",
-       "w": 29,
-       "g": 65
-      }
-     ]
-    },
-    {
-     "name": "Mid",
-     "m": 861,
-     "h": [
-      {
-       "t": -13,
-       "dir": "W",
-       "w": 18,
-       "g": 50
-      },
-      {
-       "t": -12,
-       "dir": "WNW",
-       "w": 29,
-       "g": 58
-      },
-      {
-       "t": -13,
-       "dir": "WNW",
-       "w": 29,
-       "g": 65
-      }
-     ]
-    },
-    {
-     "name": "Base",
-     "m": 542,
-     "h": [
-      {
-       "t": -12,
-       "dir": "W",
-       "w": 14,
-       "g": 32
-      },
-      {
-       "t": -10,
-       "dir": "WNW",
-       "w": 25,
-       "g": 47
+       "t": -17,
+       "dir": "SSE",
+       "w": 5,
+       "g": 13
       },
       {
        "t": -11,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "dir": "SE",
+       "w": 6,
+       "g": 18
+      },
+      {
+       "t": -8,
+       "dir": "SE",
+       "w": 10,
+       "g": 26
       }
      ]
     }
@@ -313,79 +153,238 @@
     1350
    ],
    "visibility": [
+    "Good",
     "Moderate",
-    "Moderate",
-    "Moderate"
+    "Poor"
    ],
    "ridgeWind": {
-    "day": "36–61",
-    "night": "25–58"
+    "day": "16–30",
+    "night": "12–33"
    },
-   "tonight": -18,
+   "tonight": -12,
    "freezing": "Below base",
-   "watch": "Fairly strong wind at the resort. Romance chair is closed all day for mechanical work.",
+   "watch": "Furano town was −24° at 06:00 with almost no wind. SE wind builds, with gusts to about 42 km/h in the early afternoon. Small stones were reported on the slopes yesterday.",
    "alerts": [
     {
      "type": "Wind slab",
      "level": "Watch",
-     "text": "Upper mountain. Mainly E to SE aspects. Little new snow, but strong W to NW wind all day."
-    }
-   ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:13",
-     "text": "Gondola and Powder Express running. Romance chair closed all day, mechanical work."
+     "text": "Upper mountain. Mainly E to SE aspects from yesterday’s W to NW wind. About 10 cm reported over the last two days. S to SE wind tonight can load N to NW aspects."
     },
     {
-     "time": "08:14",
-     "text": "Romance chair closed. Gondola and Powder Express still planned."
+     "type": "Clear cold night",
+     "level": "Watch",
+     "text": "Surface hoar or near-surface facets possible from last night, mainly low down. Snow tonight and tomorrow could bury it."
+    },
+    {
+     "type": "Critical warming",
+     "level": "Alert",
+     "text": "Tomorrow late morning: temperatures near 0° around the base after a fast rise from last night’s cold."
     }
    ],
+   "expected": true,
+   "updates": [],
    "status": {
-    "k": "confirmed",
-    "at": "09:07"
+    "k": "prediction",
+    "at": null
+   }
+  },
+  {
+   "id": "tomamu",
+   "name": "Tomamu",
+   "call": null,
+   "why": "Gondola and Powder Express are expected to run. Romance chair is unknown after yesterday’s closure for mechanical work.",
+   "lifts": [
+    {
+     "n": "Unkai Gondola",
+     "s": "plan",
+     "key": true
+    },
+    {
+     "n": "Powder Express",
+     "s": "plan",
+     "key": true
+    },
+    {
+     "n": "Tomamu Express",
+     "s": "plan",
+     "key": false
+    },
+    {
+     "n": "Tower Express",
+     "s": "plan",
+     "key": false
+    },
+    {
+     "n": "Romance",
+     "s": "unk",
+     "key": false
+    },
+    {
+     "n": "Nipo",
+     "s": "plan",
+     "key": false
+    }
+   ],
+   "snow": {
+    "new24": "2–4 cm",
+    "new24src": "estimate",
+    "new24at": null,
+    "depth": "90 / 55 cm",
+    "today": "3–7 cm",
+    "tomorrow": "5–12 cm",
+    "town": "4 cm",
+    "townName": "Shimukappu",
+    "depthNote": "Dec 30"
+   },
+   "levels": [
+    {
+     "name": "Top",
+     "m": 1171,
+     "h": [
+      {
+       "t": -16,
+       "dir": "SSE",
+       "w": 5,
+       "g": 18
+      },
+      {
+       "t": -13,
+       "dir": "SE",
+       "w": 6,
+       "g": 26
+      },
+      {
+       "t": -13,
+       "dir": "ESE",
+       "w": 10,
+       "g": 39
+      }
+     ]
+    },
+    {
+     "name": "Mid",
+     "m": 861,
+     "h": [
+      {
+       "t": -14,
+       "dir": "SSE",
+       "w": 5,
+       "g": 18
+      },
+      {
+       "t": -11,
+       "dir": "SE",
+       "w": 6,
+       "g": 26
+      },
+      {
+       "t": -11,
+       "dir": "ESE",
+       "w": 10,
+       "g": 39
+      }
+     ]
+    },
+    {
+     "name": "Base",
+     "m": 542,
+     "h": [
+      {
+       "t": -13,
+       "dir": "ESE",
+       "w": 3,
+       "g": 10
+      },
+      {
+       "t": -9,
+       "dir": "ESE",
+       "w": 5,
+       "g": 16
+      },
+      {
+       "t": -8,
+       "dir": "E",
+       "w": 6,
+       "g": 26
+      }
+     ]
+    }
+   ],
+   "cloudBase": [
+    null,
+    null,
+    1350
+   ],
+   "visibility": [
+    "Good",
+    "Moderate",
+    "Poor"
+   ],
+   "ridgeWind": {
+    "day": "17–48",
+    "night": "20–47"
+   },
+   "tonight": -14,
+   "freezing": "Below base",
+   "watch": "The resort expects the wind to pick up somewhat today. S wind on the ridges reaches about 45–50 km/h in the afternoon. Next lift update is due around 08:15.",
+   "alerts": [
+    {
+     "type": "Wind slab",
+     "level": "Watch",
+     "text": "Upper mountain. Mainly E to SE aspects from yesterday’s W to NW wind. S wind this afternoon and tonight can load N aspects."
+    },
+    {
+     "type": "Clear cold night",
+     "level": "Watch",
+     "text": "Surface hoar or near-surface facets possible from last night, mainly low down. Shimukappu was −23° and calm at 06:00. Snow tonight and tomorrow could bury it."
+    }
+   ],
+   "expected": true,
+   "updates": [],
+   "status": {
+    "k": "prediction",
+    "at": null
    }
   },
   {
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "Gondola is running.",
+   "why": "Gondola is expected to run from 09:00.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "run",
+     "s": "plan",
      "key": true
     },
     {
      "n": "Lift 1",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 6 pair",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 7",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 8",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
@@ -395,14 +394,15 @@
     }
    ],
    "snow": {
-    "new24": null,
+    "new24": "0–2 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": "120 / 80 cm",
-    "today": "0–1 cm",
-    "tomorrow": "3–6 cm",
-    "town": "1 cm",
+    "today": "3–7 cm",
+    "tomorrow": "4–8 cm",
+    "town": "2 cm",
     "townName": "Shintoku",
-    "new24src": null,
-    "new24at": null
+    "depthNote": "Dec 30"
    },
    "levels": [
     {
@@ -410,22 +410,22 @@
      "m": 1047,
      "h": [
       {
-       "t": -15,
-       "dir": "WNW",
-       "w": 22,
-       "g": 47
+       "t": -16,
+       "dir": "ESE",
+       "w": 3,
+       "g": 14
       },
       {
-       "t": -14,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -13,
+       "dir": "SE",
+       "w": 8,
+       "g": 24
       },
       {
-       "t": -14,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -13,
+       "dir": "ESE",
+       "w": 11,
+       "g": 32
       }
      ]
     },
@@ -434,22 +434,22 @@
      "m": 723,
      "h": [
       {
-       "t": -13,
-       "dir": "WNW",
-       "w": 22,
-       "g": 47
+       "t": -14,
+       "dir": "ESE",
+       "w": 3,
+       "g": 14
       },
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -11,
+       "dir": "SE",
+       "w": 8,
+       "g": 24
       },
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 29,
-       "g": 61
+       "t": -11,
+       "dir": "ESE",
+       "w": 11,
+       "g": 32
       }
      ]
     },
@@ -458,22 +458,155 @@
      "m": 407,
      "h": [
       {
-       "t": -8,
-       "dir": "WNW",
-       "w": 18,
-       "g": 40
-      },
-      {
-       "t": -7,
-       "dir": "WNW",
-       "w": 29,
-       "g": 54
+       "t": -13,
+       "dir": "N",
+       "w": 2,
+       "g": 10
       },
       {
        "t": -9,
-       "dir": "WNW",
-       "w": 29,
-       "g": 54
+       "dir": "SE",
+       "w": 6,
+       "g": 16
+      },
+      {
+       "t": -9,
+       "dir": "ESE",
+       "w": 10,
+       "g": 26
+      }
+     ]
+    }
+   ],
+   "cloudBase": [
+    null,
+    null,
+    1350
+   ],
+   "visibility": [
+    "Good",
+    "Moderate",
+    "Poor"
+   ],
+   "ridgeWind": {
+    "day": "9–19",
+    "night": "12–28"
+   },
+   "tonight": -14,
+   "freezing": "Below base",
+   "watch": "Sahoro Express has been closed for three days. Drifts were reported on part of North Avenue yesterday. E wind with gusts to about 42 km/h late in the afternoon.",
+   "alerts": [
+    {
+     "type": "Clear cold night",
+     "level": "Watch",
+     "text": "Surface hoar or near-surface facets possible from the nights of Dec 27 to 28 and Dec 30 to 31. Lightly covered so far. Snow tonight and tomorrow could bury it."
+    },
+    {
+     "type": "Critical warming",
+     "level": "Alert",
+     "text": "Tomorrow around midday: temperatures near 0° around the base after a fast rise."
+    }
+   ],
+   "expected": true,
+   "updates": [],
+   "status": {
+    "k": "prediction",
+    "at": null
+   }
+  },
+  {
+   "id": "asahidake",
+   "name": "Asahidake",
+   "call": null,
+   "why": "Ropeway is expected to run from 09:00.",
+   "lifts": [
+    {
+     "n": "Ropeway",
+     "s": "plan",
+     "key": true
+    }
+   ],
+   "snow": {
+    "new24": "3–8 cm",
+    "new24src": "estimate",
+    "new24at": null,
+    "depth": "175 cm",
+    "today": "2–7 cm",
+    "tomorrow": "10–18 cm",
+    "town": "3 cm",
+    "townName": "Biei",
+    "depthNote": "Dec 30"
+   },
+   "levels": [
+    {
+     "name": "Top",
+     "m": 1588,
+     "h": [
+      {
+       "t": -18,
+       "dir": "SSW",
+       "w": 8,
+       "g": 40
+      },
+      {
+       "t": -15,
+       "dir": "S",
+       "w": 10,
+       "g": 37
+      },
+      {
+       "t": -13,
+       "dir": "SSE",
+       "w": 11,
+       "g": 47
+      }
+     ]
+    },
+    {
+     "name": "Mid",
+     "m": 1340,
+     "h": [
+      {
+       "t": -16,
+       "dir": "SSW",
+       "w": 8,
+       "g": 40
+      },
+      {
+       "t": -13,
+       "dir": "S",
+       "w": 10,
+       "g": 37
+      },
+      {
+       "t": -12,
+       "dir": "SSE",
+       "w": 11,
+       "g": 47
+      }
+     ]
+    },
+    {
+     "name": "Base",
+     "m": 1104,
+     "h": [
+      {
+       "t": -15,
+       "dir": "SSE",
+       "w": 5,
+       "g": 21
+      },
+      {
+       "t": -13,
+       "dir": "SSE",
+       "w": 8,
+       "g": 31
+      },
+      {
+       "t": -11,
+       "dir": "SE",
+       "w": 13,
+       "g": 47
       }
      ]
     }
@@ -484,189 +617,40 @@
     null
    ],
    "visibility": [
-    "Poor",
     "Good",
-    "Moderate"
-   ],
-   "ridgeWind": {
-    "day": "40–54",
-    "night": "18–54"
-   },
-   "tonight": -19,
-   "freezing": "Below base",
-   "watch": "Wind has eased and Lift 8 is back to normal speed since 12:00. Visibility was poor in the morning snow and wind, and there are drifts on part of North Avenue.",
-   "alerts": [
-    {
-     "type": "Clear cold night",
-     "level": "Watch",
-     "text": "Surface hoar or near-surface facets possible from the night of Dec 27 to 28. Lightly covered so far. Wind-drifted snow could bury it today."
-    }
-   ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:36",
-     "text": "Lift 8 now running. Only Sahoro Express is closed."
-    },
-    {
-     "time": "09:13",
-     "text": "Gondola running. Lift 8 due at 09:30. Poor visibility in snow and wind."
-    }
-   ],
-   "status": {
-    "k": "confirmed",
-    "at": "16:58"
-   }
-  },
-  {
-   "id": "asahidake",
-   "name": "Asahidake",
-   "call": null,
-   "why": "Ropeway was running today, from about 10:30.",
-   "lifts": [
-    {
-     "n": "Ropeway",
-     "s": "run",
-     "key": true
-    }
-   ],
-   "snow": {
-    "new24": null,
-    "depth": "175 cm",
-    "today": "3–8 cm",
-    "tomorrow": "3–9 cm",
-    "town": "6 cm",
-    "townName": "Biei",
-    "new24src": null,
-    "new24at": null
-   },
-   "levels": [
-    {
-     "name": "Top",
-     "m": 1588,
-     "h": [
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
-      },
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
-      }
-     ]
-    },
-    {
-     "name": "Mid",
-     "m": 1340,
-     "h": [
-      {
-       "t": -18,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
-      },
-      {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -18,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
-      }
-     ]
-    },
-    {
-     "name": "Base",
-     "m": 1104,
-     "h": [
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 79
-      }
-     ]
-    }
-   ],
-   "cloudBase": [
-    1350,
-    1350,
-    1350
-   ],
-   "visibility": [
-    "Poor",
-    "Poor",
+    "Moderate",
     "Poor"
    ],
    "ridgeWind": {
-    "day": "22–47",
-    "night": "18–47"
+    "day": "14–27",
+    "night": "13–37"
    },
-   "tonight": -21,
+   "tonight": -13,
    "freezing": "Below base",
-   "watch": "Ropeway has finished for the day. At 14:00 the top had 50 km/h wind, −19° and poor visibility. First ropeway up tomorrow is 09:00.",
+   "watch": "Yesterday it opened late in strong wind and had 50 km/h at the top at 14:00. Today is less windy in the morning, with S to SE gusts to about 56 km/h late in the afternoon. Last ropeway down is 15:40.",
    "alerts": [
     {
      "type": "Wind slab",
      "level": "Alert",
-     "text": "Mainly E to SE aspects. About 15 cm of new snow since yesterday morning, more today, with W to NW wind strong enough to move it."
+     "text": "Mainly E to SE aspects. About 15 cm of new snow in two days, with 50 to 65 km/h W to NW wind yesterday. S wind late today and tonight can load N aspects."
     }
    ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "10:28",
-     "text": "Ropeway now running. Wind 50 km/h at the top, poor visibility."
-    },
-    {
-     "time": "09:13",
-     "text": "Ropeway on hold, probably wind. 58 km/h at the top."
-    },
-    {
-     "time": "08:14",
-     "text": "Wind 65 km/h at the top. Ropeway still due at 09:00, but a hold is likely."
-    }
-   ],
+   "expected": true,
+   "updates": [],
    "status": {
-    "k": "confirmed",
-    "at": "16:58"
+    "k": "planned",
+    "at": "06:09"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "Gondola is running. Chair 5 is closed today.",
+   "why": "Gondola is expected to run from 09:00. Chair 5 is expected to stay closed.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "run",
+     "s": "plan",
      "key": true
     },
     {
@@ -676,34 +660,35 @@
     },
     {
      "n": "Lift 1",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 3",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 4",
-     "s": "run",
+     "s": "plan",
      "key": false
     }
    ],
    "snow": {
-    "new24": "10 cm",
+    "new24": "2–7 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": "139 cm",
-    "today": "3–8 cm",
-    "tomorrow": "2–6 cm",
-    "town": "11 cm",
+    "today": "1–4 cm",
+    "tomorrow": "6–13 cm",
+    "town": "2 cm",
     "townName": "Asahikawa",
-    "new24src": "resort",
-    "new24at": "07:13"
+    "depthNote": "Dec 30"
    },
    "levels": [
     {
@@ -711,22 +696,22 @@
      "m": 729,
      "h": [
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 14,
-       "g": 43
+       "t": -15,
+       "dir": "SSE",
+       "w": 6,
+       "g": 18
       },
       {
        "t": -11,
-       "dir": "WNW",
-       "w": 25,
-       "g": 58
+       "dir": "SSE",
+       "w": 8,
+       "g": 24
       },
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "t": -9,
+       "dir": "SE",
+       "w": 6,
+       "g": 31
       }
      ]
     },
@@ -735,22 +720,22 @@
      "m": 464,
      "h": [
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 11,
-       "g": 40
+       "t": -13,
+       "dir": "SSE",
+       "w": 6,
+       "g": 21
       },
       {
-       "t": -10,
-       "dir": "WNW",
-       "w": 22,
-       "g": 54
+       "t": -9,
+       "dir": "SSE",
+       "w": 6,
+       "g": 24
       },
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 22,
-       "g": 50
+       "t": -8,
+       "dir": "SE",
+       "w": 5,
+       "g": 27
       }
      ]
     },
@@ -759,87 +744,75 @@
      "m": 149,
      "h": [
       {
-       "t": -7,
-       "dir": "WNW",
-       "w": 14,
-       "g": 40
-      },
-      {
-       "t": -7,
-       "dir": "NW",
-       "w": 18,
-       "g": 47
+       "t": -11,
+       "dir": "ESE",
+       "w": 8,
+       "g": 19
       },
       {
        "t": -8,
-       "dir": "NW",
-       "w": 18,
-       "g": 43
+       "dir": "ESE",
+       "w": 10,
+       "g": 27
+      },
+      {
+       "t": -6,
+       "dir": "ESE",
+       "w": 13,
+       "g": 34
       }
      ]
     }
    ],
    "cloudBase": [
-    700,
-    700,
-    700
+    null,
+    null,
+    1350
    ],
    "visibility": [
-    "Poor",
-    "Poor",
-    "Poor"
+    "Good",
+    "Good",
+    "Moderate"
    ],
    "ridgeWind": null,
-   "tonight": -17,
+   "tonight": -10,
    "freezing": "Below base",
-   "watch": "Gusts to 58 km/h at the top. Many advanced and off-piste runs are closed today for lack of snow.",
+   "watch": "Yesterday many advanced and off-piste runs were closed for lack of snow. SE wind, with gusts to about 31 km/h at the top.",
    "alerts": [],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:36",
-     "text": "Lift 3 now running. Only Chair 5 is closed."
-    },
-    {
-     "time": "09:13",
-     "text": "Gondola and Lifts 1, 2 and 4 running. Lift 3 due at 09:15."
-    },
-    {
-     "time": "08:14",
-     "text": "10 cm of new snow. Gondola due at 09:00, Chair 5 closed."
-    }
-   ],
+   "expected": true,
+   "updates": [],
    "status": {
-    "k": "confirmed",
-    "at": "07:13"
+    "k": "prediction",
+    "at": null
    }
   },
   {
    "id": "kurodake",
    "name": "Kurodake",
    "call": null,
-   "why": "Ropeway and chairlift are both stopped by strong wind.",
+   "why": "Ropeway is expected from 08:00 and the chairlift from 09:00. Both were stopped by strong wind yesterday.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "hold",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Chairlift",
-     "s": "hold",
+     "s": "plan",
      "key": false
     }
    ],
    "snow": {
-    "new24": "0 cm",
+    "new24": "1–5 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": "290 cm",
-    "today": "2–6 cm",
-    "tomorrow": "3–7 cm",
-    "town": "3 cm",
+    "today": "2–7 cm",
+    "tomorrow": "8–15 cm",
+    "town": "1 cm",
     "townName": "Sounkyo",
-    "new24src": "resort",
-    "new24at": "07:00"
+    "depthNote": "Dec 30"
    },
    "levels": [
     {
@@ -847,22 +820,22 @@
      "m": 1525,
      "h": [
       {
-       "t": -19,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
+       "t": -18,
+       "dir": "SSW",
+       "w": 8,
+       "g": 40
       },
       {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
+       "t": -14,
+       "dir": "S",
+       "w": 10,
+       "g": 37
       },
       {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
+       "t": -13,
+       "dir": "SSE",
+       "w": 11,
+       "g": 47
       }
      ]
     },
@@ -871,22 +844,22 @@
      "m": 1295,
      "h": [
       {
-       "t": -17,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
+       "t": -16,
+       "dir": "S",
+       "w": 8,
+       "g": 37
       },
       {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
+       "t": -13,
+       "dir": "S",
+       "w": 10,
+       "g": 37
       },
       {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
+       "t": -11,
+       "dir": "SSE",
+       "w": 11,
+       "g": 47
       }
      ]
     },
@@ -896,97 +869,92 @@
      "h": [
       {
        "t": -13,
-       "dir": "W",
-       "w": 18,
-       "g": 47
+       "dir": "SSE",
+       "w": 5,
+       "g": 16
       },
       {
-       "t": -13,
-       "dir": "W",
-       "w": 22,
-       "g": 50
+       "t": -11,
+       "dir": "SSE",
+       "w": 5,
+       "g": 23
       },
       {
-       "t": -13,
-       "dir": "WNW",
-       "w": 25,
-       "g": 61
+       "t": -8,
+       "dir": "ESE",
+       "w": 8,
+       "g": 27
       }
      ]
     }
    ],
    "cloudBase": [
-    1350,
-    1350,
-    1350
+    null,
+    null,
+    null
    ],
    "visibility": [
-    "Poor",
-    "Poor",
+    "Good",
+    "Moderate",
     "Poor"
    ],
    "ridgeWind": {
-    "day": "22–43",
-    "night": "18–43"
+    "day": "11–17",
+    "night": "10–28"
    },
-   "tonight": -21,
+   "tonight": -12,
    "freezing": "Below base",
-   "watch": "At 07:00 it was −16° with 54 km/h wind and a snowstorm. No restart time given. Last ropeway up is 14:20 on Dec 31 and Jan 1.",
+   "watch": "Last ropeway up is 14:20 today and tomorrow, and last ropeway down is 15:00. S to SE gusts reach about 56 km/h at the top late in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
-     "level": "Alert",
-     "text": "Mainly E to SE aspects. About 15 cm in two days, now with W to NW wind strong enough to move it."
+     "level": "Watch",
+     "text": "Mainly E to SE aspects. Around 10 cm in two days, moved by strong W to NW wind yesterday."
     }
    ],
    "expected": true,
-   "updates": [
-    {
-     "time": "08:14",
-     "text": "Ropeway and chairlift stopped, strong wind."
-    }
-   ],
+   "updates": [],
    "status": {
-    "k": "confirmed",
-    "at": "07:00"
+    "k": "prediction",
+    "at": null
    }
   },
   {
    "id": "pippu",
    "name": "Pippu",
    "call": null,
-   "why": "All four lifts are running.",
+   "why": "Lifts 2A, 2B, 6 and the rope lift are expected to run from 09:00.",
    "lifts": [
     {
      "n": "Lift 2A",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 2B",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "run",
+     "s": "plan",
      "key": false
     },
     {
      "n": "Rope lift",
-     "s": "run",
+     "s": "plan",
      "key": false
     }
    ],
    "snow": {
-    "new24": null,
+    "new24": "1–3 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": null,
-    "today": "1–3 cm",
-    "tomorrow": "2–5 cm",
-    "town": "11 cm",
-    "townName": "Asahikawa",
-    "new24src": null,
-    "new24at": null
+    "today": "1–4 cm",
+    "tomorrow": "6–12 cm",
+    "town": "2 cm",
+    "townName": "Asahikawa"
    },
    "levels": [
     {
@@ -994,22 +962,22 @@
      "m": 560,
      "h": [
       {
-       "t": -12,
-       "dir": "W",
-       "w": 11,
-       "g": 36
+       "t": -13,
+       "dir": "ESE",
+       "w": 8,
+       "g": 19
       },
       {
-       "t": -11,
-       "dir": "W",
-       "w": 18,
-       "g": 47
+       "t": -8,
+       "dir": "SE",
+       "w": 6,
+       "g": 24
       },
       {
-       "t": -12,
-       "dir": "WNW",
-       "w": 22,
-       "g": 54
+       "t": -7,
+       "dir": "E",
+       "w": 8,
+       "g": 26
       }
      ]
     },
@@ -1018,22 +986,22 @@
      "m": 395,
      "h": [
       {
-       "t": -10,
-       "dir": "NW",
-       "w": 11,
-       "g": 32
+       "t": -11,
+       "dir": "ESE",
+       "w": 6,
+       "g": 23
       },
       {
-       "t": -9,
-       "dir": "WNW",
-       "w": 18,
-       "g": 47
+       "t": -7,
+       "dir": "SSE",
+       "w": 6,
+       "g": 26
       },
       {
-       "t": -10,
-       "dir": "WNW",
-       "w": 22,
-       "g": 54
+       "t": -6,
+       "dir": "E",
+       "w": 6,
+       "g": 26
       }
      ]
     },
@@ -1042,57 +1010,46 @@
      "m": 253,
      "h": [
       {
-       "t": -9,
-       "dir": "NW",
-       "w": 7,
-       "g": 32
+       "t": -12,
+       "dir": "ESE",
+       "w": 5,
+       "g": 13
+      },
+      {
+       "t": -8,
+       "dir": "SSE",
+       "w": 5,
+       "g": 16
       },
       {
        "t": -7,
-       "dir": "WNW",
-       "w": 14,
-       "g": 43
-      },
-      {
-       "t": -9,
-       "dir": "WNW",
-       "w": 14,
-       "g": 47
+       "dir": "E",
+       "w": 6,
+       "g": 23
       }
      ]
     }
    ],
    "cloudBase": [
-    700,
+    null,
     null,
     null
    ],
    "visibility": [
-    "Moderate",
-    "Moderate",
+    "Good",
+    "Good",
     "Moderate"
    ],
    "ridgeWind": null,
-   "tonight": -16,
+   "tonight": -8,
    "freezing": "Below base",
-   "watch": "Upper parts of two runs and the ungroomed expert run are closed. Light snow on and off, with gusts to 54 km/h in the afternoon.",
-   "alerts": [
-    {
-     "type": "Critical warming",
-     "level": "Watch",
-     "text": "Fast warming tomorrow, from about −16° tonight to near −5° by tomorrow evening."
-    }
-   ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:13",
-     "text": "Lifts 2A, 2B, 6 and the rope lift running."
-    }
-   ],
+   "watch": "Open 09:00 to 16:00 today, with no night skiing. Tomorrow opens at 10:00. Yesterday the upper parts of two runs and the ungroomed expert run were closed.",
+   "alerts": [],
+   "expected": true,
+   "updates": [],
    "status": {
-    "k": "confirmed",
-    "at": "08:30"
+    "k": "prediction",
+    "at": null
    }
   },
   {
@@ -1113,14 +1070,14 @@
     }
    ],
    "snow": {
-    "new24": null,
+    "new24": "1–3 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": null,
-    "today": "1–4 cm",
-    "tomorrow": "2–6 cm",
-    "town": "9–14 cm",
-    "townName": "nearby towns",
-    "new24src": null,
-    "new24at": null
+    "today": "2–5 cm",
+    "tomorrow": "6–13 cm",
+    "town": "1–2 cm",
+    "townName": "nearby towns"
    },
    "levels": [
     {
@@ -1128,22 +1085,22 @@
      "m": 459,
      "h": [
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 14,
-       "g": 43
+       "t": -13,
+       "dir": "SE",
+       "w": 8,
+       "g": 23
       },
       {
-       "t": -10,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "t": -8,
+       "dir": "SSE",
+       "w": 8,
+       "g": 26
       },
       {
-       "t": -11,
-       "dir": "NW",
-       "w": 25,
-       "g": 58
+       "t": -6,
+       "dir": "SE",
+       "w": 8,
+       "g": 34
       }
      ]
     },
@@ -1152,22 +1109,22 @@
      "m": 333,
      "h": [
       {
-       "t": -10,
-       "dir": "WNW",
-       "w": 14,
-       "g": 36
+       "t": -13,
+       "dir": "SE",
+       "w": 8,
+       "g": 19
       },
       {
        "t": -8,
-       "dir": "NW",
-       "w": 25,
-       "g": 58
+       "dir": "SE",
+       "w": 8,
+       "g": 19
       },
       {
-       "t": -9,
-       "dir": "NW",
-       "w": 22,
-       "g": 54
+       "t": -6,
+       "dir": "ESE",
+       "w": 8,
+       "g": 24
       }
      ]
     },
@@ -1176,22 +1133,22 @@
      "m": 204,
      "h": [
       {
-       "t": -8,
-       "dir": "WNW",
-       "w": 11,
-       "g": 36
-      },
-      {
-       "t": -7,
-       "dir": "NW",
-       "w": 14,
-       "g": 47
+       "t": -12,
+       "dir": "SE",
+       "w": 5,
+       "g": 18
       },
       {
        "t": -8,
-       "dir": "NW",
-       "w": 14,
-       "g": 47
+       "dir": "SE",
+       "w": 6,
+       "g": 21
+      },
+      {
+       "t": -6,
+       "dir": "ESE",
+       "w": 10,
+       "g": 27
       }
      ]
     }
@@ -1199,22 +1156,22 @@
    "cloudBase": [
     null,
     null,
-    550
+    1350
    ],
    "visibility": [
+    "Good",
     "Moderate",
-    "Moderate",
-    "Poor"
+    "Moderate"
    ],
    "ridgeWind": null,
-   "tonight": -17,
+   "tonight": -7,
    "freezing": "Below base",
-   "watch": "9 to 14 cm of new snow measured in the nearby towns. Gusts to 58 km/h in the afternoon.",
+   "watch": "Listed opening hours are 09:00 to 15:30. SE wind, with gusts to about 34 km/h at the top.",
    "alerts": [
     {
      "type": "Critical warming",
      "level": "Watch",
-     "text": "Fast warming tomorrow, from about −17° tonight to −5° or warmer by late afternoon."
+     "text": "Fast warming today, from about −17° at dawn to near −5° by evening. Tomorrow late morning reaches about −2° or warmer at the top."
     }
    ],
    "expected": true,
@@ -1237,14 +1194,14 @@
     }
    ],
    "snow": {
-    "new24": null,
+    "new24": "0–2 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": null,
-    "today": "0–2 cm",
-    "tomorrow": "4–10 cm",
-    "town": "2 cm",
-    "townName": "Ikutora",
-    "new24src": null,
-    "new24at": null
+    "today": "3–9 cm",
+    "tomorrow": "6–13 cm",
+    "town": "0 cm",
+    "townName": "Ikutora"
    },
    "levels": [
     {
@@ -1252,22 +1209,22 @@
      "m": 603,
      "h": [
       {
-       "t": -12,
-       "dir": "W",
-       "w": 18,
-       "g": 36
+       "t": -13,
+       "dir": "ESE",
+       "w": 5,
+       "g": 14
       },
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 25,
-       "g": 54
+       "t": -9,
+       "dir": "ESE",
+       "w": 10,
+       "g": 21
       },
       {
-       "t": -11,
-       "dir": "WNW",
-       "w": 29,
-       "g": 54
+       "t": -9,
+       "dir": "E",
+       "w": 13,
+       "g": 32
       }
      ]
     },
@@ -1276,22 +1233,22 @@
      "m": 497,
      "h": [
       {
-       "t": -8,
-       "dir": "WNW",
-       "w": 11,
-       "g": 32
-      },
-      {
-       "t": -7,
-       "dir": "WNW",
-       "w": 14,
-       "g": 47
+       "t": -13,
+       "dir": "ESE",
+       "w": 5,
+       "g": 13
       },
       {
        "t": -9,
-       "dir": "WNW",
-       "w": 14,
-       "g": 47
+       "dir": "ESE",
+       "w": 8,
+       "g": 21
+      },
+      {
+       "t": -9,
+       "dir": "ESE",
+       "w": 11,
+       "g": 32
       }
      ]
     },
@@ -1300,46 +1257,57 @@
      "m": 386,
      "h": [
       {
-       "t": -8,
-       "dir": "WNW",
-       "w": 11,
-       "g": 32
-      },
-      {
-       "t": -7,
-       "dir": "WNW",
-       "w": 14,
-       "g": 47
+       "t": -13,
+       "dir": "ESE",
+       "w": 5,
+       "g": 13
       },
       {
        "t": -9,
-       "dir": "WNW",
-       "w": 14,
-       "g": 47
+       "dir": "E",
+       "w": 8,
+       "g": 24
+      },
+      {
+       "t": -9,
+       "dir": "E",
+       "w": 11,
+       "g": 27
       }
      ]
     }
    ],
    "cloudBase": [
-    950,
     null,
-    750
+    null,
+    1350
    ],
    "visibility": [
+    "Good",
     "Moderate",
-    "Moderate",
-    "Moderate"
+    "Poor"
    ],
    "ridgeWind": null,
-   "tonight": -17,
+   "tonight": -10,
    "freezing": "Below base",
-   "watch": "",
-   "alerts": [],
+   "watch": "Dec 31 and Jan 1 are also regular closing days.",
+   "alerts": [
+    {
+     "type": "Clear cold night",
+     "level": "Watch",
+     "text": "Surface hoar or near-surface facets possible from last night. Ikutora was −21° and calm at 06:00. Snow tonight and tomorrow could bury it."
+    },
+    {
+     "type": "Critical warming",
+     "level": "Alert",
+     "text": "Tomorrow around midday: temperatures near 0° from base to top after a fast rise."
+    }
+   ],
    "expected": false,
    "updates": [],
    "status": {
     "k": "confirmed",
-    "at": "16:58"
+    "at": "06:09"
    }
   },
   {
@@ -1349,14 +1317,14 @@
    "why": "Backcountry, no lifts.",
    "lifts": [],
    "snow": {
-    "new24": null,
+    "new24": "2–7 cm",
+    "new24src": "estimate",
+    "new24at": null,
     "depth": null,
-    "today": "2–6 cm",
-    "tomorrow": "4–9 cm",
-    "town": "6 cm",
-    "townName": "Biei",
-    "new24src": null,
-    "new24at": null
+    "today": "3–9 cm",
+    "tomorrow": "11–19 cm",
+    "town": "3 cm",
+    "townName": "Biei"
    },
    "levels": [
     {
@@ -1364,22 +1332,22 @@
      "m": 1748,
      "h": [
       {
-       "t": -20,
-       "dir": "NW",
-       "w": 29,
-       "g": 68
+       "t": -19,
+       "dir": "SSE",
+       "w": 5,
+       "g": 24
       },
       {
-       "t": -20,
-       "dir": "NW",
-       "w": 29,
-       "g": 72
+       "t": -17,
+       "dir": "SE",
+       "w": 8,
+       "g": 31
       },
       {
-       "t": -20,
-       "dir": "NW",
-       "w": 29,
-       "g": 79
+       "t": -15,
+       "dir": "SE",
+       "w": 13,
+       "g": 47
       }
      ]
     },
@@ -1388,22 +1356,22 @@
      "m": 1265,
      "h": [
       {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 68
+       "t": -16,
+       "dir": "S",
+       "w": 5,
+       "g": 26
       },
       {
-       "t": -17,
-       "dir": "NW",
-       "w": 29,
-       "g": 72
+       "t": -14,
+       "dir": "SSE",
+       "w": 8,
+       "g": 32
       },
       {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 79
+       "t": -12,
+       "dir": "SE",
+       "w": 13,
+       "g": 48
       }
      ]
     },
@@ -1413,47 +1381,47 @@
      "h": [
       {
        "t": -15,
-       "dir": "WNW",
-       "w": 22,
-       "g": 65
+       "dir": "SSE",
+       "w": 6,
+       "g": 27
       },
       {
-       "t": -14,
-       "dir": "NW",
-       "w": 25,
-       "g": 76
+       "t": -13,
+       "dir": "SSE",
+       "w": 8,
+       "g": 35
       },
       {
-       "t": -14,
-       "dir": "NW",
-       "w": 29,
-       "g": 83
+       "t": -11,
+       "dir": "SE",
+       "w": 13,
+       "g": 53
       }
      ]
     }
    ],
    "cloudBase": [
-    1350,
-    1350,
-    1350
+    null,
+    null,
+    1850
    ],
    "visibility": [
-    "Whiteout",
-    "Whiteout",
-    "Whiteout"
+    "Good",
+    "Moderate",
+    "Poor"
    ],
    "ridgeWind": {
-    "day": "54–61",
-    "night": "40–65"
+    "day": "24–56",
+    "night": "26–60"
    },
-   "tonight": -23,
+   "tonight": -15,
    "freezing": "Below trailhead",
-   "watch": "Strong NW wind on the ridges all day and night, in cloud and snow. Severe wind chill up high.",
+   "watch": "SE wind lower down and S to SW on the ridges, rising to about 55–60 km/h by late afternoon. Visibility drops as snow arrives after midday.",
    "alerts": [
     {
      "type": "Wind slab",
      "level": "Watch",
-     "text": "Mainly E to SE aspects. Around 10 cm in two days with NW wind all day and night. Close to alert level."
+     "text": "Mainly E to SE aspects from yesterday’s NW wind. Around 10 cm in two days. S to SW wind this afternoon and tonight can load N to NE aspects."
     }
    ],
    "expected": false,
