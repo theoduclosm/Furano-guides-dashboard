@@ -1,15 +1,15 @@
 {
  "date": "2026-12-31",
  "issued": "06:12",
- "checked": "08:07",
+ "checked": "08:44",
  "headline": "Cold start, warming with SE wind",
- "brief": "Kurodake lists its ropeway as open. The resorts plan to run the main lifts at Furano, Asahidake and Sahoro, and the gondola at Kamui, where Chair 5 is closed. Main lifts are expected at Tomamu. Furano and Kurodake reported 0 cm of new snow, Tomamu 2 cm in 24 hours. Light snow is expected from the afternoon, with more tonight and tomorrow.",
+ "brief": "Tomamu has all lifts running, including the Unkai Gondola and Powder Express. Kurodake lists its ropeway as open. The resorts plan to run the main lifts at Furano, Asahidake and Sahoro, and the gondola at Kamui, where Chair 5 is closed. Tomamu reported 6 cm of new snow in 24 hours, Furano and Kurodake 0 cm. Light snow is expected from the afternoon, with more tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The resort plans the ropeway from 08:30 and Romance 3 from 09:00.",
+   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Its page was last updated at 07:39, before opening.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -196,44 +196,44 @@
    "id": "tomamu",
    "name": "Tomamu",
    "call": null,
-   "why": "Gondola and Powder Express are expected to run. Romance chair is unknown after yesterday’s closure for mechanical work.",
+   "why": "Unkai Gondola and Powder Express are running, with all other lifts including the Romance chair.",
    "lifts": [
     {
      "n": "Unkai Gondola",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Powder Express",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Tomamu Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Tower Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Romance",
-     "s": "unk",
+     "s": "run",
      "key": false
     },
     {
      "n": "Nipo",
-     "s": "plan",
+     "s": "run",
      "key": false
     }
    ],
    "snow": {
-    "new24": "2 cm",
+    "new24": "6 cm",
     "new24src": "resort",
-    "new24at": "04:12",
-    "depth": "90 / 55 cm",
+    "new24at": "08:32",
+    "depth": "94 / 67 cm",
     "today": "3–7 cm",
     "tomorrow": "5–12 cm",
     "town": "2 cm",
@@ -329,7 +329,7 @@
    },
    "tonight": -14,
    "freezing": "Below base",
-   "watch": "The resort expects the wind to pick up somewhat today. S wind on the ridges reaches about 45–50 km/h in the afternoon. Next lift update is due around 08:15.",
+   "watch": "The resort expects the wind to pick up somewhat today. S wind on the ridges reaches about 45–50 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -342,16 +342,20 @@
      "text": "Surface hoar or near-surface facets possible from last night, mainly low down. Shimukappu was −23° and calm at 06:00. Snow tonight and tomorrow could bury it."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "08:44",
+     "text": "As of 08:32 all lifts are running, including the Romance chair that was closed yesterday. New snow is 6 cm in 24 hours, with light wind."
+    },
     {
      "time": "07:11",
      "text": "The resort reported 2 cm of new snow in 24 hours, as of 04:12."
     }
    ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "confirmed",
+    "at": "08:32"
    }
   },
   {
@@ -531,14 +535,14 @@
    ],
    "status": {
     "k": "planned",
-    "at": "08:07"
+    "at": "08:44"
    }
   },
   {
    "id": "asahidake",
    "name": "Asahidake",
    "call": null,
-   "why": "Ropeway is expected to run from 09:00.",
+   "why": "The resort lists the ropeway for today, first ride at 09:00.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -554,8 +558,7 @@
     "today": "2–7 cm",
     "tomorrow": "10–18 cm",
     "town": "1 cm",
-    "townName": "Biei",
-    "depthNote": "Dec 30"
+    "townName": "Biei"
    },
    "levels": [
     {
@@ -656,10 +659,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "08:44",
+     "text": "At 08:00 the resort reported 14 km/h wind, −17° and good visibility at the top station, with 175 cm of snow."
+    }
+   ],
    "status": {
     "k": "planned",
-    "at": "08:07"
+    "at": "08:44"
    }
   },
   {
