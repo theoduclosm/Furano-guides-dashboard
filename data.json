@@ -1,9 +1,9 @@
 {
  "date": "2026-12-30",
  "issued": "06:12",
- "checked": "09:13",
- "headline": "Furano first, Asahidake on hold for wind",
- "brief": "Cold and windy from the northwest. Furano, Tomamu and Sahoro have their key lifts running. Asahidake and Kurodake are stopped. Fresh snow is best at Kamui, with a little at Furano.",
+ "checked": "10:28",
+ "headline": "Furano first, Asahidake now open",
+ "brief": "Cold and windy from the northwest. Furano, Tomamu, Sahoro and Asahidake have their key lifts running. Kurodake is stopped. Fresh snow is best at Kamui, with a little at Furano.",
  "resorts": [
   {
    "id": "furano",
@@ -67,7 +67,7 @@
     "depth": "120 / 80 cm",
     "today": "0–2 cm",
     "tomorrow": "4–8 cm",
-    "town": "2 cm",
+    "town": "1 cm",
     "townName": "Furano town"
    },
    "levels": [
@@ -373,7 +373,7 @@
     },
     {
      "n": "Lift 8",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -480,7 +480,7 @@
    },
    "tonight": -19,
    "freezing": "Below base",
-   "watch": "Poor visibility this morning in snow and wind, and drifts on part of North Avenue. Gusts to 61 km/h from midday could slow or stop the gondola.",
+   "watch": "Lift 8 is running slowly because of strong wind. Poor visibility in snow and wind, and drifts on part of North Avenue. Gusts to 61 km/h from midday could slow or stop the gondola.",
    "alerts": [
     {
      "type": "Clear cold night",
@@ -491,8 +491,146 @@
    "expected": false,
    "updates": [
     {
+     "time": "09:36",
+     "text": "Lift 8 now running. Only Sahoro Express is closed."
+    },
+    {
      "time": "09:13",
      "text": "Gondola running. Lift 8 due at 09:30. Poor visibility in snow and wind."
+    }
+   ]
+  },
+  {
+   "id": "asahidake",
+   "name": "Asahidake",
+   "call": "GO",
+   "why": "Ropeway is running, but strong wind could stop it again.",
+   "lifts": [
+    {
+     "n": "Ropeway",
+     "s": "run",
+     "key": true
+    }
+   ],
+   "snow": {
+    "new24": null,
+    "depth": "175 cm",
+    "today": "3–8 cm",
+    "tomorrow": "3–9 cm",
+    "town": "7 cm",
+    "townName": "Biei"
+   },
+   "levels": [
+    {
+     "name": "Top",
+     "m": 1588,
+     "h": [
+      {
+       "t": -19,
+       "dir": "WNW",
+       "w": 25,
+       "g": 68
+      },
+      {
+       "t": -19,
+       "dir": "WNW",
+       "w": 29,
+       "g": 72
+      },
+      {
+       "t": -19,
+       "dir": "WNW",
+       "w": 29,
+       "g": 76
+      }
+     ]
+    },
+    {
+     "name": "Mid",
+     "m": 1340,
+     "h": [
+      {
+       "t": -18,
+       "dir": "WNW",
+       "w": 25,
+       "g": 68
+      },
+      {
+       "t": -17,
+       "dir": "WNW",
+       "w": 29,
+       "g": 72
+      },
+      {
+       "t": -18,
+       "dir": "WNW",
+       "w": 29,
+       "g": 76
+      }
+     ]
+    },
+    {
+     "name": "Base",
+     "m": 1104,
+     "h": [
+      {
+       "t": -16,
+       "dir": "WNW",
+       "w": 29,
+       "g": 72
+      },
+      {
+       "t": -16,
+       "dir": "WNW",
+       "w": 29,
+       "g": 72
+      },
+      {
+       "t": -16,
+       "dir": "WNW",
+       "w": 29,
+       "g": 79
+      }
+     ]
+    }
+   ],
+   "cloudBase": [
+    1350,
+    1350,
+    1350
+   ],
+   "visibility": [
+    "Poor",
+    "Poor",
+    "Poor"
+   ],
+   "ridgeWind": {
+    "day": "22–47",
+    "night": "18–47"
+   },
+   "tonight": -21,
+   "freezing": "Below base",
+   "watch": "At 10:00 the top had 50 km/h wind, −20° and poor visibility. Wind is easing slowly but new holds are possible.",
+   "alerts": [
+    {
+     "type": "Wind slab",
+     "level": "Alert",
+     "text": "Mainly E to SE aspects. About 15 cm of new snow since yesterday morning, more today, with W to NW wind strong enough to move it."
+    }
+   ],
+   "expected": false,
+   "updates": [
+    {
+     "time": "10:28",
+     "text": "Ropeway now running. Wind 50 km/h at the top, poor visibility."
+    },
+    {
+     "time": "09:13",
+     "text": "Ropeway on hold, probably wind. 58 km/h at the top."
+    },
+    {
+     "time": "08:14",
+     "text": "Wind 65 km/h at the top. Ropeway still due at 09:00, but a hold is likely."
     }
    ]
   },
@@ -524,7 +662,7 @@
     },
     {
      "n": "Lift 3",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -633,142 +771,16 @@
    "expected": false,
    "updates": [
     {
+     "time": "09:36",
+     "text": "Lift 3 now running. Only Chair 5 is closed."
+    },
+    {
      "time": "09:13",
      "text": "Gondola and Lifts 1, 2 and 4 running. Lift 3 due at 09:15."
     },
     {
      "time": "08:14",
      "text": "10 cm of new snow. Gondola due at 09:00, Chair 5 closed."
-    }
-   ]
-  },
-  {
-   "id": "asahidake",
-   "name": "Asahidake",
-   "call": "WAIT",
-   "why": "The ropeway did not open at 09:00. It is on hold because of the weather, probably the wind.",
-   "lifts": [
-    {
-     "n": "Ropeway",
-     "s": "hold",
-     "key": true
-    }
-   ],
-   "snow": {
-    "new24": null,
-    "depth": "175 cm",
-    "today": "3–8 cm",
-    "tomorrow": "3–9 cm",
-    "town": "7 cm",
-    "townName": "Biei"
-   },
-   "levels": [
-    {
-     "name": "Top",
-     "m": 1588,
-     "h": [
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
-      },
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -19,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
-      }
-     ]
-    },
-    {
-     "name": "Mid",
-     "m": 1340,
-     "h": [
-      {
-       "t": -18,
-       "dir": "WNW",
-       "w": 25,
-       "g": 68
-      },
-      {
-       "t": -17,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -18,
-       "dir": "WNW",
-       "w": 29,
-       "g": 76
-      }
-     ]
-    },
-    {
-     "name": "Base",
-     "m": 1104,
-     "h": [
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 72
-      },
-      {
-       "t": -16,
-       "dir": "WNW",
-       "w": 29,
-       "g": 79
-      }
-     ]
-    }
-   ],
-   "cloudBase": [
-    1350,
-    1350,
-    1350
-   ],
-   "visibility": [
-    "Poor",
-    "Poor",
-    "Poor"
-   ],
-   "ridgeWind": {
-    "day": "22–47",
-    "night": "18–47"
-   },
-   "tonight": -21,
-   "freezing": "Below base",
-   "watch": "At 09:00 the top had 58 km/h wind, −20° and poor visibility. No restart time given.",
-   "alerts": [
-    {
-     "type": "Wind slab",
-     "level": "Alert",
-     "text": "Mainly E to SE aspects. About 15 cm of new snow since yesterday morning, more today, with W to NW wind strong enough to move it."
-    }
-   ],
-   "expected": false,
-   "updates": [
-    {
-     "time": "09:13",
-     "text": "Ropeway on hold, probably wind. 58 km/h at the top."
-    },
-    {
-     "time": "08:14",
-     "text": "Wind 65 km/h at the top. Ropeway still due at 09:00, but a hold is likely."
     }
    ]
   },
