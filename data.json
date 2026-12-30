@@ -8,7 +8,7 @@
   {
    "id": "furano",
    "name": "Furano",
-   "call": "NONE",
+   "call": null,
    "why": "Ropeway and Romance 3 are running.",
    "lifts": [
     {
@@ -189,7 +189,7 @@
   {
    "id": "tomamu",
    "name": "Tomamu",
-   "call": "NONE",
+   "call": null,
    "why": "Gondola and Powder Express were running today.",
    "lifts": [
     {
@@ -350,7 +350,7 @@
   {
    "id": "sahoro",
    "name": "Sahoro",
-   "call": "NONE",
+   "call": null,
    "why": "Gondola is running.",
    "lifts": [
     {
@@ -521,7 +521,7 @@
   {
    "id": "asahidake",
    "name": "Asahidake",
-   "call": "NONE",
+   "call": null,
    "why": "Ropeway was running today, from about 10:30.",
    "lifts": [
     {
@@ -661,7 +661,7 @@
   {
    "id": "kamui",
    "name": "Kamui",
-   "call": "NONE",
+   "call": null,
    "why": "Gondola is running. Chair 5 is closed today.",
    "lifts": [
     {
@@ -817,7 +817,7 @@
   {
    "id": "kurodake",
    "name": "Kurodake",
-   "call": "NONE",
+   "call": null,
    "why": "Ropeway and chairlift are both stopped by strong wind.",
    "lifts": [
     {
@@ -954,7 +954,7 @@
   {
    "id": "pippu",
    "name": "Pippu",
-   "call": "NONE",
+   "call": null,
    "why": "All four lifts are running.",
    "lifts": [
     {
@@ -1098,7 +1098,7 @@
   {
    "id": "kamoi",
    "name": "Kamoi",
-   "call": "NONE",
+   "call": null,
    "why": "The resort does not publish lift status.",
    "lifts": [
     {
@@ -1227,7 +1227,7 @@
   {
    "id": "minamifurano",
    "name": "Minamifurano",
-   "call": "NONE",
+   "call": null,
    "why": "Not open yet. The Dec 26 opening was postponed for an equipment inspection, and no new date is published.",
    "lifts": [
     {
