@@ -68,7 +68,9 @@
     "today": "0–2 cm",
     "tomorrow": "4–8 cm",
     "town": "3 cm",
-    "townName": "Furano town"
+    "townName": "Furano town",
+    "new24src": "resort",
+    "new24at": "08:14"
    },
    "levels": [
     {
@@ -178,7 +180,11 @@
      "time": "08:14",
      "text": "5 cm of new snow at top and base. All main lifts still planned."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "14:54"
+   }
   },
   {
    "id": "tomamu",
@@ -223,7 +229,9 @@
     "today": "0–2 cm",
     "tomorrow": "3–8 cm",
     "town": "6 cm",
-    "townName": "Shimukappu"
+    "townName": "Shimukappu",
+    "new24src": "resort",
+    "new24at": "09:07"
    },
    "levels": [
     {
@@ -333,7 +341,11 @@
      "time": "08:14",
      "text": "Romance chair closed. Gondola and Powder Express still planned."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "09:07"
+   }
   },
   {
    "id": "sahoro",
@@ -388,7 +400,9 @@
     "today": "0–1 cm",
     "tomorrow": "3–6 cm",
     "town": "1 cm",
-    "townName": "Shintoku"
+    "townName": "Shintoku",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
@@ -498,7 +512,11 @@
      "time": "09:13",
      "text": "Gondola running. Lift 8 due at 09:30. Poor visibility in snow and wind."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "14:54"
+   }
   },
   {
    "id": "asahidake",
@@ -518,7 +536,9 @@
     "today": "3–8 cm",
     "tomorrow": "3–9 cm",
     "town": "7 cm",
-    "townName": "Biei"
+    "townName": "Biei",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
@@ -632,7 +652,11 @@
      "time": "08:14",
      "text": "Wind 65 km/h at the top. Ropeway still due at 09:00, but a hold is likely."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "14:54"
+   }
   },
   {
    "id": "kamui",
@@ -677,7 +701,9 @@
     "today": "3–8 cm",
     "tomorrow": "2–6 cm",
     "town": "11 cm",
-    "townName": "Asahikawa"
+    "townName": "Asahikawa",
+    "new24src": "resort",
+    "new24at": "07:13"
    },
    "levels": [
     {
@@ -782,7 +808,11 @@
      "time": "08:14",
      "text": "10 cm of new snow. Gondola due at 09:00, Chair 5 closed."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "07:13"
+   }
   },
   {
    "id": "kurodake",
@@ -807,7 +837,9 @@
     "today": "2–6 cm",
     "tomorrow": "3–7 cm",
     "town": "2 cm",
-    "townName": "Sounkyo"
+    "townName": "Sounkyo",
+    "new24src": "resort",
+    "new24at": "07:00"
    },
    "levels": [
     {
@@ -913,7 +945,11 @@
      "time": "08:14",
      "text": "Ropeway and chairlift stopped, strong wind."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "07:00"
+   }
   },
   {
    "id": "pippu",
@@ -948,7 +984,9 @@
     "today": "1–3 cm",
     "tomorrow": "2–5 cm",
     "town": "11 cm",
-    "townName": "Asahikawa"
+    "townName": "Asahikawa",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
@@ -1051,7 +1089,11 @@
      "time": "09:13",
      "text": "Lifts 2A, 2B, 6 and the rope lift running."
     }
-   ]
+   ],
+   "status": {
+    "k": "confirmed",
+    "at": "08:30"
+   }
   },
   {
    "id": "kamoi",
@@ -1076,7 +1118,9 @@
     "today": "1–4 cm",
     "tomorrow": "2–6 cm",
     "town": "9–11 cm",
-    "townName": "nearby towns"
+    "townName": "nearby towns",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
@@ -1174,7 +1218,11 @@
     }
    ],
    "expected": true,
-   "updates": []
+   "updates": [],
+   "status": {
+    "k": "none",
+    "at": null
+   }
   },
   {
    "id": "minamifurano",
@@ -1194,7 +1242,9 @@
     "today": "0–2 cm",
     "tomorrow": "4–10 cm",
     "town": "2 cm",
-    "townName": "Ikutora"
+    "townName": "Ikutora",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
@@ -1286,7 +1336,11 @@
    "watch": "",
    "alerts": [],
    "expected": false,
-   "updates": []
+   "updates": [],
+   "status": {
+    "k": "confirmed",
+    "at": "14:54"
+   }
   },
   {
    "id": "tokachidake",
@@ -1300,7 +1354,9 @@
     "today": "2–6 cm",
     "tomorrow": "4–9 cm",
     "town": "7 cm",
-    "townName": "Biei"
+    "townName": "Biei",
+    "new24src": null,
+    "new24at": null
    },
    "levels": [
     {
