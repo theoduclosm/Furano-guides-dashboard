@@ -1,9 +1,9 @@
 {
  "date": "2026-12-31",
  "issued": "06:12",
- "checked": "07:26",
+ "checked": "07:41",
  "headline": "Cold start, warming with SE wind",
- "brief": "The resorts plan to run the main lifts at Furano, Asahidake and Kurodake. Main lifts are expected at Tomamu, Sahoro and Kamui. Furano and Kurodake reported 0 cm of new snow, Tomamu 2 cm in 24 hours. Light snow is expected from the afternoon, with more tonight and tomorrow.",
+ "brief": "The resorts plan to run the main lifts at Furano, Asahidake, Kurodake and Sahoro, and the gondola at Kamui, where Chair 5 is closed. Main lifts are expected at Tomamu. Furano and Kurodake reported 0 cm of new snow, Tomamu 2 cm in 24 hours. Light snow is expected from the afternoon, with more tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
@@ -358,7 +358,7 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "Gondola is expected to run from 09:00.",
+   "why": "The gondola is waiting to open, planned from 09:00.",
    "lifts": [
     {
      "n": "Gondola",
@@ -392,7 +392,7 @@
     },
     {
      "n": "Lift 8",
-     "s": "unk",
+     "s": "plan",
      "key": false
     },
     {
@@ -405,12 +405,11 @@
     "new24": "0–2 cm",
     "new24src": "estimate",
     "new24at": null,
-    "depth": "120 / 80 cm",
+    "depth": "125 / 80 cm",
     "today": "3–7 cm",
     "tomorrow": "4–8 cm",
     "town": "2 cm",
-    "townName": "Shintoku",
-    "depthNote": "Dec 30"
+    "townName": "Shintoku"
    },
    "levels": [
     {
@@ -518,13 +517,17 @@
    "expected": true,
    "updates": [
     {
+     "time": "07:41",
+     "text": "Lift 8 is now waiting to open, planned from 09:30. The resort lists Sahoro Express as closed today."
+    },
+    {
      "time": "07:26",
      "text": "Lift 8 may stay closed today: the resort lists it as closed, while the gondola and the other lifts are waiting to open."
     }
    ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:36"
    }
   },
   {
@@ -652,14 +655,14 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "07:22"
+    "at": "07:36"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "Gondola is expected to run from 09:00. Chair 5 is expected to stay closed.",
+   "why": "The resort plans the gondola from 09:00. Chair 5 is closed today.",
    "lifts": [
     {
      "n": "Gondola",
@@ -696,12 +699,11 @@
     "new24": "2–7 cm",
     "new24src": "estimate",
     "new24at": null,
-    "depth": "139 cm",
+    "depth": "150 cm",
     "today": "1–4 cm",
     "tomorrow": "6–13 cm",
     "town": "1 cm",
-    "townName": "Asahikawa",
-    "depthNote": "Dec 30"
+    "townName": "Asahikawa"
    },
    "levels": [
     {
@@ -790,13 +792,18 @@
    "ridgeWind": null,
    "tonight": -10,
    "freezing": "Below base",
-   "watch": "Yesterday many advanced and off-piste runs were closed for lack of snow. SE wind, with gusts to about 31 km/h at the top.",
+   "watch": "Many advanced and off-piste runs are closed for lack of snow, and Shirakaba 2 is reserved for a training camp today. SE wind, with gusts to about 31 km/h at the top.",
    "alerts": [],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:41",
+     "text": "As of 07:21 the resort lists the gondola and lifts 1 to 4 for today. Chair 5 is closed, probably for lack of snow. Snow depth is 150 cm."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:21"
    }
   },
   {
