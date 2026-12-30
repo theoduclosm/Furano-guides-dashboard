@@ -1,9 +1,9 @@
 {
  "date": "2026-12-31",
  "issued": "06:12",
- "checked": "06:12",
+ "checked": "07:11",
  "headline": "Cold start, warming with SE wind",
- "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Little new snow overnight. Light snow is expected from the afternoon, with more tonight and tomorrow.",
+ "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Little new snow overnight; Tomamu reported 2 cm in 24 hours. Light snow is expected from the afternoon, with more tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
@@ -226,15 +226,14 @@
     }
    ],
    "snow": {
-    "new24": "2–4 cm",
-    "new24src": "estimate",
-    "new24at": null,
+    "new24": "2 cm",
+    "new24src": "resort",
+    "new24at": "04:12",
     "depth": "90 / 55 cm",
     "today": "3–7 cm",
     "tomorrow": "5–12 cm",
-    "town": "4 cm",
-    "townName": "Shimukappu",
-    "depthNote": "Dec 30"
+    "town": "3 cm",
+    "townName": "Shimukappu"
    },
    "levels": [
     {
@@ -340,7 +339,12 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:11",
+     "text": "The resort reported 2 cm of new snow in 24 hours, as of 04:12."
+    }
+   ],
    "status": {
     "k": "prediction",
     "at": null
@@ -533,7 +537,7 @@
     "depth": "175 cm",
     "today": "2–7 cm",
     "tomorrow": "10–18 cm",
-    "town": "3 cm",
+    "town": "2 cm",
     "townName": "Biei",
     "depthNote": "Dec 30"
    },
@@ -639,7 +643,7 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "06:09"
+    "at": "07:06"
    }
   },
   {
@@ -686,7 +690,7 @@
     "depth": "139 cm",
     "today": "1–4 cm",
     "tomorrow": "6–13 cm",
-    "town": "2 cm",
+    "town": "1 cm",
     "townName": "Asahikawa",
     "depthNote": "Dec 30"
    },
@@ -953,7 +957,7 @@
     "depth": null,
     "today": "1–4 cm",
     "tomorrow": "6–12 cm",
-    "town": "2 cm",
+    "town": "1 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -1323,7 +1327,7 @@
     "depth": null,
     "today": "3–9 cm",
     "tomorrow": "11–19 cm",
-    "town": "3 cm",
+    "town": "2 cm",
     "townName": "Biei"
    },
    "levels": [
