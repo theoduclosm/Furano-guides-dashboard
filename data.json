@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "07:10",
+ "checked": "07:26",
  "headline": "Mild with snow, strong W wind from afternoon",
  "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu about 7 cm at its base overnight, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
  "resorts": [
@@ -330,7 +330,7 @@
    },
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "The resort reports about 7 cm at the base overnight and expects about 5 cm more by 09:00. It also expects the wind to pick up today. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
+   "watch": "The resort reports about 7 cm at the base overnight and expects about 5 cm more by 09:00. It also expects the wind to pick up today, and plans its next lift update for about 08:15. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -817,12 +817,12 @@
    "updates": [
     {
      "time": "07:06",
-     "text": "As of 06:23 the resort lists the gondola and lifts 1 to 4 for today, and Chair 5 as closed. No reason is given for Chair 5."
+     "text": "As of 07:21 the resort lists the gondola and lifts 1 to 4 for today, and Chair 5 as closed. No reason is given for Chair 5."
     }
    ],
    "status": {
     "k": "planned",
-    "at": "06:23"
+    "at": "07:21"
    }
   },
   {
