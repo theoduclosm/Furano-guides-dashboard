@@ -1,15 +1,15 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "06:13",
+ "checked": "07:10",
  "headline": "Mild with snow, strong W wind from afternoon",
- "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Tomamu reports about 7 cm at its base overnight, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
+ "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu about 7 cm at its base overnight, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "Ropeway and Romance 3 are expected to run, from 08:30 and 09:00.",
+   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Both are expected to run.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -63,11 +63,10 @@
     }
    ],
    "snow": {
-    "new24": "4–8 cm",
-    "new24src": "estimate",
-    "new24at": null,
+    "new24": "5 cm",
+    "new24src": "resort",
+    "new24at": "07:06",
     "depth": "120 / 80 cm",
-    "depthNote": "Dec 31",
     "today": "5–10 cm",
     "tomorrow": "8–18 cm",
     "town": "5 cm",
@@ -163,7 +162,7 @@
    },
    "tonight": -15,
    "freezing": "300 m",
-   "watch": "Light wind at first, then W wind builds from midday, with gusts to about 53 km/h by 15:00 and near 90 km/h tonight. The Kitanomine Gondola stopped before its normal close yesterday, with no reason given.",
+   "watch": "Light wind at first, then W wind builds from midday, with gusts to about 53 km/h by 15:00 and near 90 km/h tonight. The Kitanomine Gondola stopped before its normal close yesterday, with no reason given. The resort reports small stones on the slopes today.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -182,10 +181,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:06",
+     "text": "The resort lists all lifts for today except the snow escalators, and reports new snow of 5 cm at the top and 3 cm at the base."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:06"
    }
   },
   {
@@ -233,7 +237,7 @@
     "depthNote": "Dec 31",
     "today": "4–9 cm",
     "tomorrow": "5–12 cm",
-    "town": "5 cm",
+    "town": "6 cm",
     "townName": "Shimukappu"
    },
    "levels": [
@@ -384,7 +388,7 @@
     },
     {
      "n": "Lift 8",
-     "s": "plan",
+     "s": "unk",
      "key": false
     },
     {
@@ -513,7 +517,12 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:06",
+     "text": "Lift 8 may stay closed today: the resort's page shows it as closed, while the gondola and the other lifts are waiting to open. The page is not dated today yet."
+    }
+   ],
    "status": {
     "k": "prediction",
     "at": null
@@ -649,14 +658,14 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "06:09"
+    "at": "07:06"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "Gondola is expected to run from 09:00. Chair 5 is expected to stay closed.",
+   "why": "The resort lists the gondola for today from 09:00, and it is expected to run. Chair 5 is closed today.",
    "lifts": [
     {
      "n": "Gondola",
@@ -694,7 +703,6 @@
     "new24src": "estimate",
     "new24at": null,
     "depth": "150 cm",
-    "depthNote": "Dec 31",
     "today": "6–12 cm",
     "tomorrow": "9–22 cm",
     "town": "3 cm",
@@ -787,7 +795,7 @@
    "ridgeWind": null,
    "tonight": -12,
    "freezing": "Below base",
-   "watch": "Yesterday many advanced and off-piste runs were closed for lack of snow. W wind builds from midday, with gusts to about 42 km/h at the top by 15:00 and about 75 km/h tonight.",
+   "watch": "Many advanced and off-piste runs are listed as closed today, for lack of snow or safety checks. W wind builds from midday, with gusts to about 42 km/h at the top by 15:00 and about 75 km/h tonight.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -806,10 +814,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:06",
+     "text": "As of 06:23 the resort lists the gondola and lifts 1 to 4 for today, and Chair 5 as closed. No reason is given for Chair 5."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "06:23"
    }
   },
   {
