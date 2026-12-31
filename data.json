@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "07:26",
+ "checked": "07:37",
  "headline": "Mild with snow, strong W wind from afternoon",
  "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu about 7 cm at its base overnight, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
  "resorts": [
@@ -388,7 +388,7 @@
     },
     {
      "n": "Lift 8",
-     "s": "unk",
+     "s": "plan",
      "key": false
     },
     {
@@ -518,6 +518,10 @@
    ],
    "expected": true,
    "updates": [
+    {
+     "time": "07:37",
+     "text": "Lift 8 is now expected to run from 09:30: the resort's page shows it waiting to open, with the gondola and the other lifts. The page is not dated today yet."
+    },
     {
      "time": "07:06",
      "text": "Lift 8 may stay closed today: the resort's page shows it as closed, while the gondola and the other lifts are waiting to open. The page is not dated today yet."
