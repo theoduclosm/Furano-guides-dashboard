@@ -1,9 +1,9 @@
 {
  "date": "2026-12-31",
  "issued": "06:12",
- "checked": "09:46",
+ "checked": "12:00",
  "headline": "Cold start, warming with SE wind",
- "brief": "Tomamu has all lifts running, including the Unkai Gondola and Powder Express. The Asahidake ropeway and the Kurodake ropeway and chairlift are running. The Sahoro gondola is on hold for mechanical maintenance, with opening now planned for 10:00, and six other lifts are running. Furano and Kamui list their main lifts for today, but their pages date from before opening. Chair 5 at Kamui is closed. Tomamu reported 6 cm of new snow in 24 hours, Furano and Kurodake 0 cm. Light snow is expected from the afternoon, with more tonight and tomorrow.",
+ "brief": "The Sahoro gondola is now running, after a delay for mechanical maintenance. Tomamu has all lifts running, including the Unkai Gondola and Powder Express. The Asahidake ropeway and the Kurodake ropeway and chairlift are running. Furano and Kamui list their main lifts for today, but their pages date from before opening. Chair 5 at Kamui is closed. Tomamu reported 6 cm of new snow in 24 hours, Furano and Kurodake 0 cm. Light snow is expected from the afternoon, with more tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
@@ -362,11 +362,11 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "The gondola is on hold for mechanical maintenance, with opening now planned for 10:00. Lifts 1, 2, 6, 6 pair, 7 and 8 are running.",
+   "why": "The gondola is running, with lifts 1, 2, 6, 6 pair, 7 and 8. Sahoro Express is closed today.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "hold",
+     "s": "run",
      "key": true
     },
     {
@@ -518,8 +518,12 @@
      "text": "Tomorrow around midday: temperatures near 0° around the base after a fast rise."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "12:00",
+     "text": "The gondola is running, with hours listed as 10:00 to 15:30. Its opening was delayed this morning for mechanical maintenance."
+    },
     {
      "time": "09:46",
      "text": "At 09:30 the resort delayed the gondola again, to 10:00, for mechanical maintenance. Lift 8 is now running."
@@ -543,7 +547,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:30"
+    "at": "11:58"
    }
   },
   {
@@ -683,7 +687,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:44"
+    "at": "11:58"
    }
   },
   {
@@ -961,6 +965,10 @@
    ],
    "expected": false,
    "updates": [
+    {
+     "time": "12:00",
+     "text": "The resort lists the 12:20 ropeway run as cancelled for a staff lunch break. Other runs are every 20 minutes."
+    },
     {
      "time": "09:46",
      "text": "As of 09:00 the resort shows the ropeway and chairlift as open, with 14 km/h wind, −14°, 0 cm of new snow and 305 cm of snow depth."
