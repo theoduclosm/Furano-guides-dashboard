@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "08:11",
+ "checked": "08:47",
  "headline": "Mild with snow, strong W wind from afternoon",
  "brief": "Main lifts are listed or expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu 6 cm in 24 hours, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
  "resorts": [
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "5 cm",
     "new24src": "resort",
-    "new24at": "08:11",
+    "new24at": "08:46",
     "depth": "120 / 80 cm",
     "today": "5–10 cm",
     "tomorrow": "8–18 cm",
@@ -189,7 +189,7 @@
    ],
    "status": {
     "k": "planned",
-    "at": "08:11"
+    "at": "08:46"
    }
   },
   {
@@ -329,7 +329,7 @@
    },
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "The resort reports light NW wind and −6.5° at 08:02. It expects the wind to pick up today, and plans its next lift update for about 08:15. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
+   "watch": "The resort reports light NW wind and −6.5° at 08:02. It expects the wind to pick up today. Its lift update planned for about 08:15 had not appeared at 08:41. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -536,7 +536,7 @@
    ],
    "status": {
     "k": "planned",
-    "at": "08:11"
+    "at": "08:41"
    }
   },
   {
@@ -556,7 +556,6 @@
     "new24src": "estimate",
     "new24at": null,
     "depth": "175 cm",
-    "depthNote": "Dec 31",
     "today": "5–10 cm",
     "tomorrow": "15–30 cm",
     "town": "1 cm",
@@ -652,7 +651,7 @@
    },
    "tonight": -19,
    "freezing": "Below base",
-   "watch": "Light wind at opening, then W wind builds from midday, with gusts to about 64 km/h by 15:00 and above 110 km/h tonight. On Dec 30 the ropeway was on hold with 58 to 65 km/h at the top station. Last ropeway down is 15:40.",
+   "watch": "The resort reports snow, −5°, 29 km/h wind and poor visibility at the top station at 08:00. W wind builds from midday, with gusts to about 64 km/h by 15:00 and above 110 km/h tonight. On Dec 30 the ropeway was on hold with 58 to 65 km/h at the top station. Last ropeway down is 15:40.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -666,10 +665,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "08:47",
+     "text": "At 08:00 the resort reports snow, −5°, 29 km/h wind and poor visibility at the top station, and a depth of 175 cm. The ropeway is still listed from 09:00."
+    }
+   ],
    "status": {
     "k": "planned",
-    "at": "08:11"
+    "at": "08:41"
    }
   },
   {
@@ -857,7 +861,7 @@
     "new24": "0 cm",
     "new24src": "resort",
     "new24at": "06:00",
-    "depth": "300 cm",
+    "depth": "305 cm",
     "today": "4–9 cm",
     "tomorrow": "14–26 cm",
     "town": "0 cm",
@@ -967,7 +971,12 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "08:47",
+     "text": "The resort reports a depth of 305 cm as of 06:00, with no new snow since yesterday."
+    }
+   ],
    "status": {
     "k": "planned",
     "at": "05:30"
