@@ -1,59 +1,59 @@
 {
  "date": "2026-12-31",
  "issued": "06:12",
- "checked": "12:00",
+ "checked": "15:04",
  "headline": "Cold start, warming with SE wind",
- "brief": "The Sahoro gondola is now running, after a delay for mechanical maintenance. Tomamu has all lifts running, including the Unkai Gondola and Powder Express. The Asahidake ropeway and the Kurodake ropeway and chairlift are running. Furano and Kamui list their main lifts for today, but their pages date from before opening. Chair 5 at Kamui is closed. Tomamu reported 6 cm of new snow in 24 hours, Furano and Kurodake 0 cm. Light snow is expected from the afternoon, with more tonight and tomorrow.",
+ "brief": "Furano has the ropeway and Romance 3 running as of 14:20, while the Kitanomine Gondola is on hold. Tomamu had all lifts running as of 08:32, including the Unkai Gondola and Powder Express. The Sahoro gondola and the Asahidake ropeway are running. The Kurodake ropeway and chairlift were open as of 12:00. Kamui lists its gondola for today, but its page dates from before opening, and Chair 5 is closed. Tomamu reported 6 cm of new snow in 24 hours, Furano and Kurodake 0 cm. It is snowing at the Asahidake top station with poor visibility, and more snow is expected tonight and tomorrow.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Its page was last updated at 07:39, before opening.",
+   "why": "The ropeway and Romance 3 are running, as of 14:20. The Kitanomine Gondola is on hold.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Romance 3",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Downhill 1 quad",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Romance 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Kitanomine Gondola",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Kitanomine quad",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Kitanomine Romance 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Prince Romance",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Link lift",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -69,7 +69,7 @@
     "depth": "120 / 80 cm",
     "today": "3–8 cm",
     "tomorrow": "8–16 cm",
-    "town": "2 cm",
+    "town": "0 cm",
     "townName": "Furano town"
    },
    "levels": [
@@ -180,16 +180,20 @@
      "text": "Tomorrow late morning: temperatures near 0° around the base after a fast rise from last night’s cold."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "15:04",
+     "text": "As of 14:20 the resort shows the Kitanomine Gondola as not running, before its normal 15:20 close. No reason is given. All other lifts are running except the snow escalators."
+    },
     {
      "time": "07:26",
      "text": "The resort lists all lifts for today except the snow escalators, and reported 0 cm of new snow."
     }
    ],
    "status": {
-    "k": "planned",
-    "at": "07:39"
+    "k": "confirmed",
+    "at": "14:20"
    }
   },
   {
@@ -236,7 +240,7 @@
     "depth": "94 / 67 cm",
     "today": "3–7 cm",
     "tomorrow": "5–12 cm",
-    "town": "2 cm",
+    "town": "3 cm",
     "townName": "Shimukappu"
    },
    "levels": [
@@ -547,7 +551,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "11:58"
+    "at": "14:57"
    }
   },
   {
@@ -673,6 +677,10 @@
    "expected": false,
    "updates": [
     {
+     "time": "15:04",
+     "text": "At 14:00 the resort reported snow, 25 km/h wind, −13° and poor visibility at the top station, with 175 cm of snow. The ropeway is still running."
+    },
+    {
      "time": "09:46",
      "text": "At 09:00 the resort reported 14 km/h wind, −15° and good visibility at the top station. The ropeway is still running."
     },
@@ -687,7 +695,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "11:58"
+    "at": "14:57"
    }
   },
   {
@@ -842,7 +850,7 @@
    "id": "kurodake",
    "name": "Kurodake",
    "call": null,
-   "why": "The ropeway and the chairlift are running, as of 09:00. Both were stopped by strong wind yesterday.",
+   "why": "The ropeway and the chairlift were open as of 12:00. Both were stopped by strong wind yesterday.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -966,6 +974,10 @@
    "expected": false,
    "updates": [
     {
+     "time": "15:04",
+     "text": "As of 12:00 the resort shows the ropeway and chairlift as open, with 14 km/h wind and −14°. Their normal hours today end at 15:00 and 14:20."
+    },
+    {
      "time": "12:00",
      "text": "The resort lists the 12:20 ropeway run as cancelled for a staff lunch break. Other runs are every 20 minutes."
     },
@@ -988,7 +1000,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:00"
+    "at": "12:00"
    }
   },
   {
