@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "07:37",
+ "checked": "08:11",
  "headline": "Mild with snow, strong W wind from afternoon",
- "brief": "Main lifts are expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu about 7 cm at its base overnight, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
+ "brief": "Main lifts are listed or expected to run at Furano, Tomamu, Sahoro, Kamui, Asahidake and Kurodake. Furano reports 5 cm of new snow at the top, Tomamu 6 cm in 24 hours, and Kurodake 0 cm since yesterday. Snow falls all day, with W wind building from midday and very strong tonight.",
  "resorts": [
   {
    "id": "furano",
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "5 cm",
     "new24src": "resort",
-    "new24at": "07:06",
+    "new24at": "08:11",
     "depth": "120 / 80 cm",
     "today": "5–10 cm",
     "tomorrow": "8–18 cm",
@@ -189,14 +189,14 @@
    ],
    "status": {
     "k": "planned",
-    "at": "07:06"
+    "at": "08:11"
    }
   },
   {
    "id": "tomamu",
    "name": "Tomamu",
    "call": null,
-   "why": "Unkai Gondola and Powder Express are expected to run.",
+   "why": "The resort lists Unkai Gondola, Powder Express and all other lifts for today, as of 08:02. They are expected to run.",
    "lifts": [
     {
      "n": "Unkai Gondola",
@@ -230,11 +230,10 @@
     }
    ],
    "snow": {
-    "new24": "7–12 cm",
-    "new24src": "estimate",
-    "new24at": null,
-    "depth": "94 / 67 cm",
-    "depthNote": "Dec 31",
+    "new24": "6 cm",
+    "new24src": "resort",
+    "new24at": "08:02",
+    "depth": "99 / 70 cm",
     "today": "4–9 cm",
     "tomorrow": "5–12 cm",
     "town": "6 cm",
@@ -330,7 +329,7 @@
    },
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "The resort reports about 7 cm at the base overnight and expects about 5 cm more by 09:00. It also expects the wind to pick up today, and plans its next lift update for about 08:15. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
+   "watch": "The resort reports light NW wind and −6.5° at 08:02. It expects the wind to pick up today, and plans its next lift update for about 08:15. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -344,17 +343,22 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "08:11",
+     "text": "As of 08:02 the resort lists all six lifts for today, and reports 6 cm of new snow in 24 hours and a depth of 99 cm at the top and 70 cm at the base."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "08:02"
    }
   },
   {
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "Gondola is expected to run from 09:00. Sahoro Express is expected to stay closed.",
+   "why": "The resort lists the gondola from 09:00, and it is expected to run. Sahoro Express is closed today.",
    "lifts": [
     {
      "n": "Gondola",
@@ -401,8 +405,7 @@
     "new24": "3–7 cm",
     "new24src": "estimate",
     "new24at": null,
-    "depth": "125 / 80 cm",
-    "depthNote": "Dec 31",
+    "depth": "120 / 75 cm",
     "today": "2–5 cm",
     "tomorrow": "3–8 cm",
     "town": "4 cm",
@@ -498,7 +501,7 @@
    },
    "tonight": -15,
    "freezing": "450 m",
-   "watch": "Sahoro Express has been closed for four days. The gondola opened late yesterday after mechanical maintenance. WNW wind builds from midday, with gusts to about 45 km/h by 15:00 and near 90 km/h tonight.",
+   "watch": "The resort reports snow now and expects heavy snow later. Sahoro Express has been closed for four days. The gondola opened late yesterday after mechanical maintenance. WNW wind builds from midday, with gusts to about 45 km/h by 15:00 and near 90 km/h tonight.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -519,6 +522,10 @@
    "expected": true,
    "updates": [
     {
+     "time": "08:11",
+     "text": "The resort's page is now dated today. It lists the gondola from 09:00, lifts 1, 2, 6, 6 pair and 7, and Lift 8 from 09:30. Sahoro Express is closed for the day, with no reason given."
+    },
+    {
      "time": "07:37",
      "text": "Lift 8 is now expected to run from 09:30: the resort's page shows it waiting to open, with the gondola and the other lifts. The page is not dated today yet."
     },
@@ -528,8 +535,8 @@
     }
    ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "08:11"
    }
   },
   {
@@ -662,7 +669,7 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "07:06"
+    "at": "08:11"
    }
   },
   {
@@ -709,7 +716,7 @@
     "depth": "150 cm",
     "today": "6–12 cm",
     "tomorrow": "9–22 cm",
-    "town": "3 cm",
+    "town": "4 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -833,7 +840,7 @@
    "id": "kurodake",
    "name": "Kurodake",
    "call": null,
-   "why": "Ropeway is listed from 08:00 and the chairlift from 09:00. Both are expected to run.",
+   "why": "The resort lists the ropeway from 08:00 and the chairlift from 09:00. Its page was last updated at 05:30, before opening. Both are expected to run.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -1000,7 +1007,7 @@
     "depth": null,
     "today": "5–10 cm",
     "tomorrow": "9–20 cm",
-    "town": "3 cm",
+    "town": "4 cm",
     "townName": "Asahikawa"
    },
    "levels": [
