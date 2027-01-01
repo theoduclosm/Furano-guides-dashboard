@@ -1,19 +1,19 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "08:10",
+ "checked": "08:43",
  "headline": "Very strong W wind with snow",
- "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. At Sahoro the gondola and Lift 8 are on hold for strong wind, probably all day, and the other lifts are on hold too. At Pippu only Lift 2A is listed to run today. Furano lists its lifts for today, but Kitanomine Gondola is on hold, probably for wind. Kamui lists all its lifts, including Chair 5, and the Asahidake ropeway is listed from 09:00. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
+ "brief": "Strong wind has stopped many upper lifts. Kurodake is closed today and tomorrow. On hold: the Asahidake ropeway, Unkai Gondola and Powder Express at Tomamu, the gondola and Chair 5 at Kamui, and the gondola at Sahoro, where it is listed as suspended all day. Furano shows its ropeway as open, with Romance 3 listed from 09:00 and Kitanomine Gondola on hold. Four lifts are running at Tomamu. At Pippu only Lift 2A is listed. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. New snow reported: Tomamu 26 cm, Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Both are expected to run, but strong wind could delay or stop them. Kitanomine Gondola is on hold, probably for strong wind.",
+   "why": "The resort shows the ropeway as open since 08:30. Romance 3 is listed from 09:00 and is expected to run, but strong wind could delay or stop it. Kitanomine Gondola is on hold, probably for strong wind.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
@@ -28,7 +28,7 @@
     },
     {
      "n": "Romance 2",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -38,7 +38,7 @@
     },
     {
      "n": "Kitanomine quad",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -48,7 +48,7 @@
     },
     {
      "n": "Prince Romance",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "08:06",
+    "new24at": "08:41",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
@@ -178,6 +178,10 @@
    "expected": true,
    "updates": [
     {
+     "time": "08:41",
+     "text": "The ropeway, Romance 2, Kitanomine quad and Prince Romance are shown as open. Romance 3, Downhill 1 quad and the link lift are listed from 09:00."
+    },
+    {
      "time": "07:26",
      "text": "Kitanomine Gondola is now on hold, probably for strong wind. The ropeway and the other lifts are still listed for today."
     },
@@ -187,57 +191,56 @@
     }
    ],
    "status": {
-    "k": "planned",
-    "at": "08:06"
+    "k": "confirmed",
+    "at": "08:41"
    }
   },
   {
    "id": "tomamu",
    "name": "Tomamu",
    "call": null,
-   "why": "Unkai Gondola and Powder Express are uncertain: strong wind will probably delay or stop them for part of the day. The other lifts are expected to run.",
+   "why": "Unkai Gondola and Powder Express are on hold, probably for strong wind. Tomamu Express, Tower Express, Romance and Nipo are running.",
    "lifts": [
     {
      "n": "Unkai Gondola",
-     "s": "unk",
+     "s": "hold",
      "key": true
     },
     {
      "n": "Powder Express",
-     "s": "unk",
+     "s": "hold",
      "key": true
     },
     {
      "n": "Tomamu Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Tower Express",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Romance",
-     "s": "plan",
+     "s": "run",
      "key": false
     },
     {
      "n": "Nipo",
-     "s": "plan",
+     "s": "run",
      "key": false
     }
    ],
    "snow": {
-    "new24": "10–16 cm",
-    "new24src": "estimate",
-    "new24at": null,
-    "depth": "99 / 70 cm",
+    "new24": "26 cm",
+    "new24src": "resort",
+    "new24at": "08:26",
+    "depth": "107 / 76 cm",
     "today": "1–4 cm",
     "tomorrow": "3–8 cm",
     "town": "11 cm",
-    "townName": "Shimukappu",
-    "depthNote": "Jan 1"
+    "townName": "Shimukappu"
    },
    "levels": [
     {
@@ -329,31 +332,41 @@
    },
    "tonight": -14,
    "freezing": "Below base",
-   "watch": "The resort says the wind will strengthen today and plans its next lift update for about 08:15. Gusts of about 100 km/h at mid-mountain and top until mid-afternoon. The resort reports about 10 cm of new snow at the base since 16:00 yesterday.",
+   "watch": "The resort reports strong wind and -13 C this morning. Gusts of about 100 km/h are expected at mid-mountain and top until mid-afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
      "level": "Alert",
-     "text": "Upper mountain. W wind loads mainly E aspects, with about 15 cm of new snow in two days and very strong wind today."
+     "text": "Upper mountain. W wind loads mainly E aspects, with 26 cm of new snow in the last 24 hours and very strong wind today."
+    },
+    {
+     "type": "Heavy snow",
+     "level": "Watch",
+     "text": "The resort reports 26 cm in the 24 hours to this morning."
     },
     {
      "type": "Clear cold night",
      "level": "Alert",
-     "text": "Surface hoar or near-surface facets possible from the night of Dec 30 to 31, mainly low down, now buried by more than 10 cm of new snow."
+     "text": "Surface hoar or near-surface facets possible from the night of Dec 30 to 31, mainly low down, now buried by more than 20 cm of new snow."
     }
    ],
-   "expected": true,
-   "updates": [],
+   "expected": false,
+   "updates": [
+    {
+     "time": "08:26",
+     "text": "Unkai Gondola and Powder Express are on hold, probably for strong wind. The other four lifts are running. The resort reports 26 cm of new snow in 24 hours."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "confirmed",
+    "at": "08:26"
    }
   },
   {
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "The gondola and Lift 8 are on hold for strong wind, and the resort says this will very likely last all day. The other lifts, including Sahoro Express, are also on hold while the resort checks conditions.",
+   "why": "The gondola and Lift 8 are on hold for strong wind, and the resort now lists them as suspended all day. Sahoro Express is closed for the day. The other lifts are on hold while the resort checks conditions.",
    "lifts": [
     {
      "n": "Gondola",
@@ -392,7 +405,7 @@
     },
     {
      "n": "Sahoro Express",
-     "s": "hold",
+     "s": "shut",
      "key": false
     }
    ],
@@ -512,6 +525,10 @@
    "expected": false,
    "updates": [
     {
+     "time": "08:43",
+     "text": "The gondola and Lift 8 are now listed as suspended all day for strong wind. Sahoro Express is shown as closed for the day. Lifts 1, 2, 6, 6 pair and 7 are still on hold."
+    },
+    {
      "time": "08:10",
      "text": "The gondola and Lift 8 are on hold for strong wind, very likely all day. All other lifts are on hold while the resort checks conditions, probably also for the wind."
     },
@@ -526,18 +543,18 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "08:10"
+    "at": "08:43"
    }
   },
   {
    "id": "asahidake",
    "name": "Asahidake",
    "call": null,
-   "why": "The ropeway is listed from 09:00, but strong wind will probably delay or stop it. Last one down is listed for 15:40.",
+   "why": "The ropeway is on hold for the weather, probably strong wind. Its listed hours today are 09:00 to 15:40.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "unk",
+     "s": "hold",
      "key": true
     }
    ],
@@ -549,8 +566,7 @@
     "today": "8–16 cm",
     "tomorrow": "6–15 cm",
     "town": "12 cm",
-    "townName": "Biei",
-    "depthNote": "Jan 1"
+    "townName": "Biei"
    },
    "levels": [
     {
@@ -642,7 +658,7 @@
    },
    "tonight": -17,
    "freezing": "Below base",
-   "watch": "W wind about 58 km/h at the top, with gusts of about 130 km/h until mid-afternoon, easing from this evening. On Dec 30 the ropeway was on hold with 58 to 65 km/h at the top station. Snow all day.",
+   "watch": "The resort measured 65 km/h wind, -19 C, snow and poor visibility at the top station at 08:00. Gusts of about 130 km/h are expected at the top until mid-afternoon, easing from this evening. Snow all day.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -655,27 +671,32 @@
      "text": "40 cm or more possible over the two days to tomorrow morning."
     }
    ],
-   "expected": true,
-   "updates": [],
+   "expected": false,
+   "updates": [
+    {
+     "time": "08:43",
+     "text": "The ropeway is on hold because of the weather, probably strong wind: 65 km/h at the top station at 08:00."
+    }
+   ],
    "status": {
-    "k": "planned",
-    "at": "08:06"
+    "k": "confirmed",
+    "at": "08:43"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "The resort lists the gondola from 09:00 and Chair 5 from 09:15. Both are expected to run, but strong wind could delay or stop them.",
+   "why": "The gondola, Chair 5 and Lift 3 are on hold for strong wind. Lifts 1, 2 and 4 are listed from 09:00.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "plan",
+     "s": "hold",
      "key": true
     },
     {
      "n": "Chair 5",
-     "s": "plan",
+     "s": "hold",
      "key": true
     },
     {
@@ -690,7 +711,7 @@
     },
     {
      "n": "Lift 3",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
@@ -796,7 +817,7 @@
    "ridgeWind": null,
    "tonight": -10,
    "freezing": "Below base",
-   "watch": "W wind about 35 to 43 km/h at the top, with gusts of 76 to 87 km/h until mid-afternoon, easing tonight. Chair 5 is listed for the first time since Dec 28. Deep Powder, Fresh Powder, Treerun, Bumps and Todomatsu are closed for safety checks, and Royal Powder for lack of snow.",
+   "watch": "W wind about 35 to 43 km/h at the top, with gusts of 76 to 87 km/h until mid-afternoon, easing tonight. Deep Powder, Fresh Powder, Treerun, Bumps and Todomatsu are closed for safety checks, and Royal Powder for lack of snow.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -809,16 +830,20 @@
      "text": "Asahikawa had 29 cm in the 24 hours to 07:00. More snow today, lighter than yesterday."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "08:31",
+     "text": "The gondola, Chair 5 and Lift 3 are on hold for strong wind. Lifts 1, 2 and 4 are still listed from 09:00."
+    },
     {
      "time": "07:16",
      "text": "The resort lists all lifts for today, including Chair 5 from 09:15 to 14:30. Several advanced runs are closed for safety checks."
     }
    ],
    "status": {
-    "k": "planned",
-    "at": "07:16"
+    "k": "confirmed",
+    "at": "08:31"
    }
   },
   {
