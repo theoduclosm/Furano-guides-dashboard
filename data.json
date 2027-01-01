@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "06:17",
+ "checked": "07:11",
  "headline": "Very strong W wind with snow",
- "brief": "No resort has confirmed its lifts for today yet. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Lifts low on the mountain are expected to run. Delays or stops are likely on the Asahidake ropeway, at Kurodake, and on the Sahoro gondola, Unkai Gondola and Powder Express. New snow is probably heaviest in the north: Asahikawa and Sounkyo had 29 cm in 24 hours, Furano town 11 cm.",
+ "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. Furano lists its lifts for today, and the Asahidake ropeway is listed from 09:00. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, the Sahoro gondola, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The ropeway and Romance 3 are expected to run, but strong wind could delay or stop them. The resort has not published today's status yet.",
+   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Both are expected to run, but strong wind could delay or stop them.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -63,15 +63,14 @@
     }
    ],
    "snow": {
-    "new24": "10–18 cm",
-    "new24src": "estimate",
-    "new24at": null,
-    "depth": "120 / 80 cm",
+    "new24": "15 cm",
+    "new24src": "resort",
+    "new24at": "07:11",
+    "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
     "town": "11 cm",
-    "townName": "Furano town",
-    "depthNote": "Jan 1"
+    "townName": "Furano town"
    },
    "levels": [
     {
@@ -163,7 +162,7 @@
    },
    "tonight": -12,
    "freezing": "Below base",
-   "watch": "W wind about 43 km/h at the top, with gusts of 90 to 98 km/h until mid-afternoon, easing tonight. The ropeway and Romance 3 ran on Dec 30, when gusts of about 60 km/h were expected. The resort reported small stones on the slopes yesterday.",
+   "watch": "The resort reports 36 km/h wind at the top this morning. W wind about 43 km/h is expected there, with gusts of 90 to 98 km/h until mid-afternoon, easing tonight. The resort warns of small stones on the slopes.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -177,10 +176,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:11",
+     "text": "The resort lists all lifts for today except the snow escalators, and reports new snow of 15 cm at the top and 30 cm at the base."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:11"
    }
   },
   {
@@ -227,7 +231,7 @@
     "depth": "99 / 70 cm",
     "today": "1–4 cm",
     "tomorrow": "3–8 cm",
-    "town": "12 cm",
+    "town": "11 cm",
     "townName": "Shimukappu",
     "depthNote": "Jan 1"
    },
@@ -503,7 +507,12 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:06",
+     "text": "Lift 8 may stay closed today: the resort's page shows it as closed, while the gondola and the other lifts are waiting to open. The page is not dated today yet."
+    }
+   ],
    "status": {
     "k": "prediction",
     "at": null
@@ -638,8 +647,8 @@
    "expected": true,
    "updates": [],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:06"
    }
   },
   {
@@ -801,29 +810,28 @@
    "id": "kurodake",
    "name": "Kurodake",
    "call": null,
-   "why": "The ropeway and the chairlift are uncertain: strong wind will probably keep them closed for at least part of the day. The resort has not published today's status yet.",
+   "why": "The ropeway and the chairlift are closed all day today and tomorrow, Jan 3, for strong wind and heavy snow.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "unk",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Chairlift",
-     "s": "unk",
+     "s": "shut",
      "key": false
     }
    ],
    "snow": {
-    "new24": "20–30 cm",
-    "new24src": "estimate",
-    "new24at": null,
-    "depth": "305 cm",
+    "new24": "20 cm",
+    "new24src": "resort",
+    "new24at": "07:00",
+    "depth": "320 cm",
     "today": "6–12 cm",
     "tomorrow": "4–10 cm",
     "town": "29 cm",
-    "townName": "Sounkyo",
-    "depthNote": "Jan 1"
+    "townName": "Sounkyo"
    },
    "levels": [
     {
@@ -915,7 +923,7 @@
    },
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "W wind about 58 km/h at the top, with gusts of about 130 km/h until mid-afternoon, easing from this evening. On Dec 30 both lifts were stopped for strong wind, with 54 km/h measured by the resort.",
+   "watch": "The resort measured 72 km/h wind and -15 C at 07:00. Gusts of about 130 km/h are expected at the top until mid-afternoon, easing from this evening.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -928,11 +936,16 @@
      "text": "Sounkyo had 29 cm in the 24 hours to 06:00. 40 cm or more possible over the two days to tomorrow morning."
     }
    ],
-   "expected": true,
-   "updates": [],
+   "expected": false,
+   "updates": [
+    {
+     "time": "07:00",
+     "text": "The resort closed the ropeway and the chairlift for all of Jan 2 and Jan 3, for strong wind and heavy snow. It reports 20 cm of new snow since yesterday."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "confirmed",
+    "at": "07:00"
    }
   },
   {
