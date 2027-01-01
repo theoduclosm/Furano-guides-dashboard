@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "07:11",
+ "checked": "07:26",
  "headline": "Very strong W wind with snow",
- "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. Furano lists its lifts for today, and the Asahidake ropeway is listed from 09:00. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, the Sahoro gondola, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
+ "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. Furano lists its lifts for today, but Kitanomine Gondola is on hold, probably for wind. Kamui lists all its lifts, including Chair 5, and the Asahidake ropeway is listed from 09:00. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, the Sahoro gondola, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Both are expected to run, but strong wind could delay or stop them.",
+   "why": "The resort lists the ropeway from 08:30 and Romance 3 from 09:00. Both are expected to run, but strong wind could delay or stop them. Kitanomine Gondola is on hold, probably for strong wind.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -33,7 +33,7 @@
     },
     {
      "n": "Kitanomine Gondola",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "07:11",
+    "new24at": "07:26",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
@@ -178,13 +178,17 @@
    "expected": true,
    "updates": [
     {
+     "time": "07:26",
+     "text": "Kitanomine Gondola is now on hold, probably for strong wind. The ropeway and the other lifts are still listed for today."
+    },
+    {
      "time": "07:11",
      "text": "The resort lists all lifts for today except the snow escalators, and reports new snow of 15 cm at the top and 30 cm at the base."
     }
    ],
    "status": {
     "k": "planned",
-    "at": "07:11"
+    "at": "07:26"
    }
   },
   {
@@ -648,14 +652,14 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "07:06"
+    "at": "07:26"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "The gondola is expected to run, but strong wind could delay or stop it. Chair 5 is expected to stay closed.",
+   "why": "The resort lists the gondola from 09:00 and Chair 5 from 09:15. Both are expected to run, but strong wind could delay or stop them.",
    "lifts": [
     {
      "n": "Gondola",
@@ -664,7 +668,7 @@
     },
     {
      "n": "Chair 5",
-     "s": "shut",
+     "s": "plan",
      "key": true
     },
     {
@@ -696,8 +700,7 @@
     "today": "2–6 cm",
     "tomorrow": "5–14 cm",
     "town": "29 cm",
-    "townName": "Asahikawa",
-    "depthNote": "Jan 1"
+    "townName": "Asahikawa"
    },
    "levels": [
     {
@@ -786,7 +789,7 @@
    "ridgeWind": null,
    "tonight": -10,
    "freezing": "Below base",
-   "watch": "W wind about 35 to 43 km/h at the top, with gusts of 76 to 87 km/h until mid-afternoon, easing tonight. Chair 5 has been closed every day since Dec 28. Yesterday many advanced runs were closed for lack of snow or safety checks.",
+   "watch": "W wind about 35 to 43 km/h at the top, with gusts of 76 to 87 km/h until mid-afternoon, easing tonight. Chair 5 is listed for the first time since Dec 28. Deep Powder, Fresh Powder, Treerun, Bumps and Todomatsu are closed for safety checks, and Royal Powder for lack of snow.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -796,14 +799,19 @@
     {
      "type": "Heavy snow",
      "level": "Watch",
-     "text": "Asahikawa had 29 cm in the 24 hours to 06:00. More snow today, lighter than yesterday."
+     "text": "Asahikawa had 29 cm in the 24 hours to 07:00. More snow today, lighter than yesterday."
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:16",
+     "text": "The resort lists all lifts for today, including Chair 5 from 09:15 to 14:30. Several advanced runs are closed for safety checks."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:16"
    }
   },
   {
@@ -933,7 +941,7 @@
     {
      "type": "Heavy snow",
      "level": "Alert",
-     "text": "Sounkyo had 29 cm in the 24 hours to 06:00. 40 cm or more possible over the two days to tomorrow morning."
+     "text": "Sounkyo had 29 cm in the 24 hours to 07:00. 40 cm or more possible over the two days to tomorrow morning."
     }
    ],
    "expected": false,
@@ -1082,7 +1090,7 @@
     {
      "type": "Heavy snow",
      "level": "Watch",
-     "text": "Asahikawa had 29 cm in the 24 hours to 06:00. More snow today, lighter than yesterday."
+     "text": "Asahikawa had 29 cm in the 24 hours to 07:00. More snow today, lighter than yesterday."
     }
    ],
    "expected": true,
