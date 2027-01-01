@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
  "issued": "06:13",
- "checked": "12:10",
+ "checked": "15:13",
  "headline": "Mild with snow, strong W wind from afternoon",
- "brief": "The Sahoro gondola, the Asahidake ropeway and the Kurodake ropeway and chairlift are running. Furano, Tomamu and Kamui list their main lifts for today, but their pages still date from before opening. Chair 5 at Kamui and Sahoro Express are closed. Furano reports 5 cm of new snow at the top and Tomamu 6 cm in 24 hours, both from this morning. Kurodake reported 0 cm at 06:00. Snow falls all day, with W wind building this afternoon and very strong tonight.",
+ "brief": "At Sahoro, Lift 8 has been on hold since 14:10 and the gondola runs at reduced speed, both for strong wind. The Asahidake ropeway is running. The Kurodake ropeway and chairlift were open at 12:00, and their normal hours ended at 15:00. Furano, Tomamu and Kamui list their main lifts for today, but their pages still date from before opening. Chair 5 at Kamui and Sahoro Express are closed. Furano reports 5 cm of new snow at the top and Tomamu 6 cm in 24 hours, both from this morning. W wind gets very strong tonight, with more snow.",
  "resorts": [
   {
    "id": "furano",
@@ -69,7 +69,7 @@
     "depth": "120 / 80 cm",
     "today": "5–10 cm",
     "tomorrow": "8–18 cm",
-    "town": "7 cm",
+    "town": "6 cm",
     "townName": "Furano town"
    },
    "levels": [
@@ -329,7 +329,7 @@
    },
    "tonight": -16,
    "freezing": "Below base",
-   "watch": "The resort reports light NW wind and −6.5° at 08:02. It expects the wind to pick up today. Its lift update planned for about 08:15 had not appeared at 12:00. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
+   "watch": "The resort reports light NW wind and −6.5° at 08:02. It expects the wind to pick up today. Its lift update planned for about 08:15 had not appeared at 15:00. W wind on the ridges reaches about 45 to 60 km/h in the afternoon.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -358,7 +358,7 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "The gondola is running, with lifts 1, 2, 6, 6 pair, 7 and 8. Sahoro Express is closed today.",
+   "why": "The gondola is running at reduced speed and Lift 8 is on hold, both for strong wind. Lifts 1, 2, 6, 6 pair and 7 are running. Sahoro Express is closed today.",
    "lifts": [
     {
      "n": "Gondola",
@@ -392,7 +392,7 @@
     },
     {
      "n": "Lift 8",
-     "s": "run",
+     "s": "hold",
      "key": false
     },
     {
@@ -408,7 +408,7 @@
     "depth": "120 / 75 cm",
     "today": "2–5 cm",
     "tomorrow": "3–8 cm",
-    "town": "6 cm",
+    "town": "7 cm",
     "townName": "Shintoku"
    },
    "levels": [
@@ -501,7 +501,7 @@
    },
    "tonight": -15,
    "freezing": "450 m",
-   "watch": "The resort reports snow now and expects heavy snow later. Sahoro Express has been closed for four days. The gondola opened late yesterday after mechanical maintenance. WNW wind builds from midday, with gusts to about 45 km/h by 15:00 and near 90 km/h tonight.",
+   "watch": "The resort reports snow now and expects heavy snow later. Sahoro Express has been closed for four days. The gondola opened late yesterday after mechanical maintenance. WNW wind reaches gusts of about 45 km/h this afternoon and near 90 km/h tonight.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -521,6 +521,10 @@
    ],
    "expected": false,
    "updates": [
+    {
+     "time": "15:13",
+     "text": "The resort put Lift 8 on hold at 14:10 because of strong wind. The gondola is running at reduced speed, also for strong wind. Lifts 1, 2, 6, 6 pair and 7 are running."
+    },
     {
      "time": "09:42",
      "text": "Lift 8 is now running. All lifts are running except Sahoro Express, which stays closed."
@@ -544,7 +548,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "12:00"
+    "at": "15:00"
    }
   },
   {
@@ -566,7 +570,7 @@
     "depth": "175 cm",
     "today": "5–10 cm",
     "tomorrow": "15–30 cm",
-    "town": "5 cm",
+    "town": "6 cm",
     "townName": "Biei"
    },
    "levels": [
@@ -659,7 +663,7 @@
    },
    "tonight": -19,
    "freezing": "Below base",
-   "watch": "The resort reports snow, −5°, 29 km/h wind and poor visibility at the top station at 09:00. W wind builds from midday, with gusts to about 64 km/h by 15:00 and above 110 km/h tonight. On Dec 30 the ropeway was on hold with 58 to 65 km/h at the top station. Last ropeway down is 15:40.",
+   "watch": "The resort reports snow, −9°, 22 km/h wind and poor visibility at the top station at 14:00. W wind is building, with gusts to about 64 km/h this afternoon and above 110 km/h tonight. On Dec 30 the ropeway was on hold with 58 to 65 km/h at the top station. Last ropeway down is 15:40.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -675,6 +679,10 @@
    "expected": false,
    "updates": [
     {
+     "time": "15:13",
+     "text": "At 14:00 the resort reports snow, −9°, 22 km/h wind and poor visibility at the top station, and a depth of 175 cm. The ropeway is running."
+    },
+    {
      "time": "09:42",
      "text": "At 09:00 the resort reports the same conditions as at 08:00: snow, −5°, 29 km/h wind and poor visibility at the top station, and a depth of 175 cm. The ropeway is running."
     },
@@ -689,7 +697,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "12:00"
+    "at": "15:00"
    }
   },
   {
@@ -864,7 +872,7 @@
    "id": "kurodake",
    "name": "Kurodake",
    "call": null,
-   "why": "The ropeway and the chairlift are open, as of 12:00.",
+   "why": "The ropeway and the chairlift were open as of 12:00. Normal hours today ended at 15:00.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -884,7 +892,7 @@
     "depth": "305 cm",
     "today": "4–9 cm",
     "tomorrow": "14–26 cm",
-    "town": "4 cm",
+    "town": "8 cm",
     "townName": "Sounkyo"
    },
    "levels": [
@@ -992,6 +1000,10 @@
    ],
    "expected": false,
    "updates": [
+    {
+     "time": "15:13",
+     "text": "Sounkyo town has had 8 cm in 24 hours, all since this morning. The resort has not updated its page since 12:00, and its 0 cm figure is from 06:00."
+    },
     {
      "time": "12:10",
      "text": "As of 12:00 the resort shows the ropeway and the chairlift as open, with snow, −5° and 18 km/h wind. Its new snow figure, 0 cm, is from 06:00. Sounkyo town has had 4 cm this morning."
@@ -1183,7 +1195,7 @@
     "depth": null,
     "today": "6–12 cm",
     "tomorrow": "5–15 cm",
-    "town": "13–15 cm",
+    "town": "13–16 cm",
     "townName": "nearby towns"
    },
    "levels": [
@@ -1440,7 +1452,7 @@
     "depth": null,
     "today": "5–11 cm",
     "tomorrow": "14–25 cm",
-    "town": "5 cm",
+    "town": "6 cm",
     "townName": "Biei"
    },
    "levels": [
