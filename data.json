@@ -1,9 +1,9 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "07:37",
+ "checked": "08:10",
  "headline": "Very strong W wind with snow",
- "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. Furano lists its lifts for today, but Kitanomine Gondola is on hold, probably for wind. Kamui lists all its lifts, including Chair 5, and the Asahidake ropeway is listed from 09:00. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, the Sahoro gondola, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
+ "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. At Sahoro the gondola and Lift 8 are on hold for strong wind, probably all day, and the other lifts are on hold too. At Pippu only Lift 2A is listed to run today. Furano lists its lifts for today, but Kitanomine Gondola is on hold, probably for wind. Kamui lists all its lifts, including Chair 5, and the Asahidake ropeway is listed from 09:00. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "07:37",
+    "new24at": "08:06",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
@@ -188,7 +188,7 @@
    ],
    "status": {
     "k": "planned",
-    "at": "07:37"
+    "at": "08:06"
    }
   },
   {
@@ -353,46 +353,46 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "The gondola and Lift 8 are uncertain: strong wind will probably delay or stop them. Lifts 1, 2, 6, 6 pair and 7 are expected to run. Sahoro Express is expected to stay closed.",
+   "why": "The gondola and Lift 8 are on hold for strong wind, and the resort says this will very likely last all day. The other lifts, including Sahoro Express, are also on hold while the resort checks conditions.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "unk",
+     "s": "hold",
      "key": true
     },
     {
      "n": "Lift 1",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Lift 6 pair",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Lift 7",
-     "s": "plan",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Lift 8",
-     "s": "unk",
+     "s": "hold",
      "key": false
     },
     {
      "n": "Sahoro Express",
-     "s": "shut",
+     "s": "hold",
      "key": false
     }
    ],
@@ -400,12 +400,11 @@
     "new24": "3–7 cm",
     "new24src": "estimate",
     "new24at": null,
-    "depth": "120 / 75 cm",
+    "depth": "120 / 80 cm",
     "today": "1–3 cm",
     "tomorrow": "1–4 cm",
     "town": "4 cm",
-    "townName": "Shintoku",
-    "depthNote": "Jan 1"
+    "townName": "Shintoku"
    },
    "levels": [
     {
@@ -487,8 +486,8 @@
     1150
    ],
    "visibility": [
+    "Whiteout",
     "Poor",
-    "Moderate",
     "Poor"
    ],
    "ridgeWind": {
@@ -497,7 +496,7 @@
    },
    "tonight": -12,
    "freezing": "Below base",
-   "watch": "W wind with gusts of about 93 km/h at the top and 95 km/h at the base. Yesterday Lift 8 was put on hold at 14:10 and the gondola ran at reduced speed, both for strong wind. Sahoro Express has been closed every day since Dec 28.",
+   "watch": "The resort reports strong wind, snow and whiteout now, and expects stronger wind and more snow from about 10:00. W wind with gusts of about 93 km/h is expected at the top and 95 km/h at the base.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -510,8 +509,12 @@
      "text": "Surface hoar or near-surface facets possible from the nights of Dec 27 to 28 and Dec 30 to 31, probably buried in places by wind-drifted snow."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "08:10",
+     "text": "The gondola and Lift 8 are on hold for strong wind, very likely all day. All other lifts are on hold while the resort checks conditions, probably also for the wind."
+    },
     {
      "time": "07:37",
      "text": "Lift 8 is now shown as waiting to open, with hours from 09:30 to 15:30, like the gondola and the other lifts. Strong wind will probably still delay or stop it. Sahoro Express is still shown as closed."
@@ -522,8 +525,8 @@
     }
    ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "confirmed",
+    "at": "08:10"
    }
   },
   {
@@ -656,7 +659,7 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "07:37"
+    "at": "08:06"
    }
   },
   {
@@ -703,7 +706,7 @@
     "depth": "150 cm",
     "today": "2–6 cm",
     "tomorrow": "5–14 cm",
-    "town": "29 cm",
+    "town": "28 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -964,7 +967,7 @@
    "id": "pippu",
    "name": "Pippu",
    "call": null,
-   "why": "Lifts 2A, 2B, 6 and the rope lift are expected to run. Strong wind could delay or stop the upper ones.",
+   "why": "The resort lists only Lift 2A for today. Lift 6 is closed for heavy snow and strong wind, and Lift 2B and the rope lift are closed all day.",
    "lifts": [
     {
      "n": "Lift 2A",
@@ -973,17 +976,17 @@
     },
     {
      "n": "Lift 2B",
-     "s": "plan",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "plan",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Rope lift",
-     "s": "plan",
+     "s": "shut",
      "key": false
     }
    ],
@@ -994,7 +997,7 @@
     "depth": null,
     "today": "4–8 cm",
     "tomorrow": "3–9 cm",
-    "town": "29 cm",
+    "town": "28 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -1084,7 +1087,7 @@
    "ridgeWind": null,
    "tonight": -10,
    "freezing": "Below base",
-   "watch": "W wind about 40 km/h at mid-mountain and top, with gusts of about 85 km/h until mid-afternoon, easing tonight. The last lift update from the resort is from Dec 30.",
+   "watch": "With Lift 6 closed, the Beginner, Family, Strawberry and Dynamic courses are closed, and only the lower parts of Diamond and Golden are open. W wind about 40 km/h at mid-mountain and top, with gusts of about 85 km/h until mid-afternoon, easing tonight.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -1098,10 +1101,15 @@
     }
    ],
    "expected": true,
-   "updates": [],
+   "updates": [
+    {
+     "time": "07:30",
+     "text": "Lift 6 is closed for heavy snow and strong wind. Lift 2B and the rope lift are closed all day. Lift 2A is listed to run."
+    }
+   ],
    "status": {
-    "k": "prediction",
-    "at": null
+    "k": "planned",
+    "at": "07:30"
    }
   },
   {
@@ -1128,7 +1136,7 @@
     "depth": null,
     "today": "1–3 cm",
     "tomorrow": "5–14 cm",
-    "town": "13–18 cm",
+    "town": "10–18 cm",
     "townName": "nearby towns"
    },
    "levels": [
