@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "07:26",
+ "checked": "07:37",
  "headline": "Very strong W wind with snow",
  "brief": "Kurodake is closed today and tomorrow for strong wind and heavy snow. Furano lists its lifts for today, but Kitanomine Gondola is on hold, probably for wind. Kamui lists all its lifts, including Chair 5, and the Asahidake ropeway is listed from 09:00. W wind is much stronger than on any day since Dec 28, with gusts of about 75 to 130 km/h at the tops, easing from this evening. Delays or stops are likely on the Asahidake ropeway, the Sahoro gondola, Unkai Gondola and Powder Express. New snow reported: Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "07:26",
+    "new24at": "07:37",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
@@ -188,7 +188,7 @@
    ],
    "status": {
     "k": "planned",
-    "at": "07:26"
+    "at": "07:37"
    }
   },
   {
@@ -513,6 +513,10 @@
    "expected": true,
    "updates": [
     {
+     "time": "07:37",
+     "text": "Lift 8 is now shown as waiting to open, with hours from 09:30 to 15:30, like the gondola and the other lifts. Strong wind will probably still delay or stop it. Sahoro Express is still shown as closed."
+    },
+    {
      "time": "07:06",
      "text": "Lift 8 may stay closed today: the resort's page shows it as closed, while the gondola and the other lifts are waiting to open. The page is not dated today yet."
     }
@@ -652,7 +656,7 @@
    "updates": [],
    "status": {
     "k": "planned",
-    "at": "07:26"
+    "at": "07:37"
    }
   },
   {
