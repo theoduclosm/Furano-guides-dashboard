@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "09:19",
+ "checked": "09:47",
  "headline": "Very strong W wind with snow",
- "brief": "Strong wind has stopped many upper lifts. Kurodake is closed today and tomorrow. On hold: the Asahidake ropeway, Unkai Gondola and Powder Express at Tomamu, the gondola and Chair 5 at Kamui, and the gondola at Sahoro, where it is listed as suspended all day. Furano shows its ropeway as open and lists Romance 3 from 09:00. Downhill 1 quad, Romance 2 and the link lift there are shown as closed, and Kitanomine Gondola and Kitanomine Romance 2 as on hold. Running: four lifts at Tomamu, and Lifts 1, 2 and 4 at Kamui. At Pippu only Lift 2A is listed. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. New snow reported: Tomamu 26 cm, Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
+ "brief": "Strong wind has stopped many upper lifts. Running: the Asahidake ropeway, the ropeway and Romance 3 at Furano, four lifts at Tomamu, and Lifts 1, 2 and 4 at Kamui. On hold: Unkai Gondola and Powder Express at Tomamu, the gondola and Chair 5 at Kamui, Kitanomine Gondola and Kitanomine Romance 2 at Furano, and all Sahoro lifts except Sahoro Express, which is closed. The Sahoro gondola is listed as suspended all day. Kurodake is closed today and tomorrow. At Pippu only Lift 2A is listed, from 09:30. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. New snow reported: Tomamu 26 cm, Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
    "name": "Furano",
    "call": null,
-   "why": "The resort shows the ropeway as open. Romance 3 is listed as open from 09:00, but the resort's last update was at 08:58, just before that. Downhill 1 quad, Romance 2 and the link lift are shown as closed. Kitanomine Gondola and Kitanomine Romance 2 are on hold, probably for strong wind.",
+   "why": "The ropeway, Romance 3, Downhill 1 quad and Romance 2 are running, with Kitanomine quad, Prince Romance and the link lift. Kitanomine Gondola and Kitanomine Romance 2 are on hold, probably for strong wind.",
    "lifts": [
     {
      "n": "Ropeway",
@@ -18,17 +18,17 @@
     },
     {
      "n": "Romance 3",
-     "s": "plan",
+     "s": "run",
      "key": true
     },
     {
      "n": "Downhill 1 quad",
-     "s": "shut",
+     "s": "run",
      "key": false
     },
     {
      "n": "Romance 2",
-     "s": "shut",
+     "s": "run",
      "key": false
     },
     {
@@ -53,7 +53,7 @@
     },
     {
      "n": "Link lift",
-     "s": "shut",
+     "s": "run",
      "key": false
     },
     {
@@ -65,7 +65,7 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "08:58",
+    "new24at": "09:45",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
@@ -175,8 +175,12 @@
      "text": "Surface hoar or near-surface facets possible from the night of Dec 30 to 31, now buried by new and wind-drifted snow."
     }
    ],
-   "expected": true,
+   "expected": false,
    "updates": [
+    {
+     "time": "09:45",
+     "text": "Romance 3 is running. Downhill 1 quad, Romance 2 and the link lift are open again. Kitanomine Gondola and Kitanomine Romance 2 are still on hold, probably for strong wind."
+    },
     {
      "time": "08:58",
      "text": "Downhill 1 quad, Romance 2 and the link lift are now shown as closed, and Kitanomine Romance 2 as on hold, probably for strong wind. The ropeway, Kitanomine quad and Prince Romance are shown as open. Romance 3 is listed from 09:00."
@@ -196,7 +200,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "08:58"
+    "at": "09:45"
    }
   },
   {
@@ -239,7 +243,7 @@
    "snow": {
     "new24": "26 cm",
     "new24src": "resort",
-    "new24at": "09:14",
+    "new24at": "09:37",
     "depth": "107 / 76 cm",
     "today": "1–4 cm",
     "tomorrow": "3–8 cm",
@@ -367,7 +371,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:14"
+    "at": "09:37"
    }
   },
   {
@@ -551,18 +555,18 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:13"
+    "at": "09:41"
    }
   },
   {
    "id": "asahidake",
    "name": "Asahidake",
    "call": null,
-   "why": "The ropeway is on hold for the weather, probably strong wind. Its listed hours today are 09:00 to 15:40.",
+   "why": "The ropeway is running. Its listed hours today are 09:00 to 15:40, and the resort says it may stop for the weather.",
    "lifts": [
     {
      "n": "Ropeway",
-     "s": "hold",
+     "s": "run",
      "key": true
     }
    ],
@@ -656,7 +660,7 @@
     1000
    ],
    "visibility": [
-    "Whiteout",
+    "Poor",
     "Whiteout",
     "Whiteout"
    ],
@@ -666,7 +670,7 @@
    },
    "tonight": -17,
    "freezing": "Below base",
-   "watch": "The resort measured 65 km/h wind, -19 C, snow and poor visibility at the top station at 08:00. Gusts of about 130 km/h are expected at the top until mid-afternoon, easing from this evening. Snow all day.",
+   "watch": "The resort measured 50 km/h wind, -19 C, snow and poor visibility at the top station at 09:30, down from 65 km/h at 08:00. Gusts of about 130 km/h are expected at the top until mid-afternoon, easing from this evening. Snow all day.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -682,13 +686,17 @@
    "expected": false,
    "updates": [
     {
+     "time": "09:41",
+     "text": "The ropeway is now running after the earlier hold. Wind at the top station was 50 km/h at 09:30, down from 65 km/h at 08:00."
+    },
+    {
      "time": "08:43",
      "text": "The ropeway is on hold because of the weather, probably strong wind: 65 km/h at the top station at 08:00."
     }
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:13"
+    "at": "09:41"
    }
   },
   {
@@ -1004,7 +1012,7 @@
    "id": "pippu",
    "name": "Pippu",
    "call": null,
-   "why": "The resort lists only Lift 2A for today. Lift 6 is closed for heavy snow and strong wind, and Lift 2B and the rope lift are closed all day.",
+   "why": "The resort lists only Lift 2A for today, from 09:30. Lift 6 is closed for heavy snow and strong wind, and Lift 2B and the rope lift are closed all day.",
    "lifts": [
     {
      "n": "Lift 2A",
@@ -1140,13 +1148,17 @@
    "expected": true,
    "updates": [
     {
+     "time": "09:00",
+     "text": "Lift 2A is listed to start at 09:30. The resort says it may stop for bad weather. Lift 6, Lift 2B and the rope lift are still closed."
+    },
+    {
      "time": "07:30",
      "text": "Lift 6 is closed for heavy snow and strong wind. Lift 2B and the rope lift are closed all day. Lift 2A is listed to run."
     }
    ],
    "status": {
     "k": "planned",
-    "at": "07:30"
+    "at": "09:00"
    }
   },
   {
