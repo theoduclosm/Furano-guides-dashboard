@@ -1,9 +1,9 @@
 {
  "date": "2027-01-02",
  "issued": "06:17",
- "checked": "09:47",
+ "checked": "12:00",
  "headline": "Very strong W wind with snow",
- "brief": "Strong wind has stopped many upper lifts. Running: the Asahidake ropeway, the ropeway and Romance 3 at Furano, four lifts at Tomamu, and Lifts 1, 2 and 4 at Kamui. On hold: Unkai Gondola and Powder Express at Tomamu, the gondola and Chair 5 at Kamui, Kitanomine Gondola and Kitanomine Romance 2 at Furano, and all Sahoro lifts except Sahoro Express, which is closed. The Sahoro gondola is listed as suspended all day. Kurodake is closed today and tomorrow. At Pippu only Lift 2A is listed, from 09:30. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. New snow reported: Tomamu 26 cm, Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
+ "brief": "Strong wind has stopped many upper lifts. Running: the Asahidake ropeway, the ropeway and Romance 3 at Furano, four lifts at Tomamu, and at Kamui the gondola (since 11:30) and Lifts 1, 2 and 4. On hold: Unkai Gondola and Powder Express at Tomamu, and Kitanomine Gondola and Kitanomine Romance 2 at Furano. Closed for the day: all of Sahoro, and Chair 5 and Lift 3 at Kamui. Kurodake is closed today and tomorrow. At Pippu only Lift 2A is listed, from 09:30. W wind is very strong, with gusts of about 75 to 130 km/h at the tops, easing from this evening. New snow reported: Tomamu 26 cm, Kurodake 20 cm, Furano 15 cm at the top and 30 cm at the base.",
  "resorts": [
   {
    "id": "furano",
@@ -65,11 +65,11 @@
    "snow": {
     "new24": "15 cm",
     "new24src": "resort",
-    "new24at": "09:45",
+    "new24at": "09:48",
     "depth": "120 / 100 cm",
     "today": "3–7 cm",
     "tomorrow": "5–11 cm",
-    "town": "10 cm",
+    "town": "9 cm",
     "townName": "Furano town"
    },
    "levels": [
@@ -200,7 +200,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:45"
+    "at": "09:48"
    }
   },
   {
@@ -247,7 +247,7 @@
     "depth": "107 / 76 cm",
     "today": "1–4 cm",
     "tomorrow": "3–8 cm",
-    "town": "10 cm",
+    "town": "9 cm",
     "townName": "Shimukappu"
    },
    "levels": [
@@ -378,41 +378,41 @@
    "id": "sahoro",
    "name": "Sahoro",
    "call": null,
-   "why": "The gondola and Lift 8 are on hold for strong wind, and the resort now lists them as suspended all day. Sahoro Express is closed for the day. The other lifts are on hold while the resort checks conditions.",
+   "why": "All lifts and the gondola are closed for the rest of the day: the resort sees no prospect of the weather improving.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "hold",
+     "s": "shut",
      "key": true
     },
     {
      "n": "Lift 1",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 2",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 6",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 6 pair",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 7",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
      "n": "Lift 8",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
@@ -428,7 +428,7 @@
     "depth": "120 / 80 cm",
     "today": "1–3 cm",
     "tomorrow": "1–4 cm",
-    "town": "4 cm",
+    "town": "3 cm",
     "townName": "Shintoku"
    },
    "levels": [
@@ -521,7 +521,7 @@
    },
    "tonight": -12,
    "freezing": "Below base",
-   "watch": "The resort reports strong wind, snow and whiteout now, and expects stronger wind and more snow from about 10:00. W wind with gusts of about 93 km/h is expected at the top and 95 km/h at the base.",
+   "watch": "The resort reports strong wind, snow and continuing whiteout. W wind with gusts of about 93 km/h is expected at the top and 95 km/h at the base. Last order at the resort restaurant is 13:00.",
    "alerts": [
     {
      "type": "Wind slab",
@@ -536,6 +536,10 @@
    ],
    "expected": false,
    "updates": [
+    {
+     "time": "11:30",
+     "text": "The resort has closed the gondola and all lifts for the day because the weather is not expected to improve: strong wind, snow and whiteout."
+    },
     {
      "time": "08:43",
      "text": "The gondola and Lift 8 are now listed as suspended all day for strong wind. Sahoro Express is shown as closed for the day. Lifts 1, 2, 6, 6 pair and 7 are still on hold."
@@ -555,7 +559,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:41"
+    "at": "11:30"
    }
   },
   {
@@ -577,7 +581,7 @@
     "depth": "175 cm",
     "today": "8–16 cm",
     "tomorrow": "6–15 cm",
-    "town": "11 cm",
+    "town": "8 cm",
     "townName": "Biei"
    },
    "levels": [
@@ -696,23 +700,23 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:41"
+    "at": "11:58"
    }
   },
   {
    "id": "kamui",
    "name": "Kamui",
    "call": null,
-   "why": "The gondola, Chair 5 and Lift 3 are on hold for strong wind. Lifts 1, 2 and 4 are running.",
+   "why": "The gondola is running, with hours from 11:30 to 15:00 today. Lifts 1, 2 and 4 are running. Chair 5 and Lift 3 are closed all day for strong wind.",
    "lifts": [
     {
      "n": "Gondola",
-     "s": "hold",
+     "s": "run",
      "key": true
     },
     {
      "n": "Chair 5",
-     "s": "hold",
+     "s": "shut",
      "key": true
     },
     {
@@ -727,7 +731,7 @@
     },
     {
      "n": "Lift 3",
-     "s": "hold",
+     "s": "shut",
      "key": false
     },
     {
@@ -743,7 +747,7 @@
     "depth": "150 cm",
     "today": "2–6 cm",
     "tomorrow": "5–14 cm",
-    "town": "26 cm",
+    "town": "23 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -849,6 +853,10 @@
    "expected": false,
    "updates": [
     {
+     "time": "11:56",
+     "text": "The gondola is now running, from 11:30 to 15:00, with three people per cabin. Chair 5 and Lift 3 are now closed all day for strong wind."
+    },
+    {
      "time": "09:12",
      "text": "Lifts 1, 2 and 4 are running. The gondola, Chair 5 and Lift 3 are still on hold for strong wind."
     },
@@ -863,7 +871,7 @@
    ],
    "status": {
     "k": "confirmed",
-    "at": "09:12"
+    "at": "11:56"
    }
   },
   {
@@ -890,7 +898,7 @@
     "depth": "320 cm",
     "today": "6–12 cm",
     "tomorrow": "4–10 cm",
-    "town": "29 cm",
+    "town": "30 cm",
     "townName": "Sounkyo"
    },
    "levels": [
@@ -1042,7 +1050,7 @@
     "depth": null,
     "today": "4–8 cm",
     "tomorrow": "3–9 cm",
-    "town": "26 cm",
+    "town": "23 cm",
     "townName": "Asahikawa"
    },
    "levels": [
@@ -1309,7 +1317,7 @@
     "depth": null,
     "today": "1–4 cm",
     "tomorrow": "3–8 cm",
-    "town": "7 cm",
+    "town": "6 cm",
     "townName": "Ikutora"
    },
    "levels": [
@@ -1432,7 +1440,7 @@
     "depth": null,
     "today": "5–10 cm",
     "tomorrow": "7–16 cm",
-    "town": "11 cm",
+    "town": "8 cm",
     "townName": "Biei"
    },
    "levels": [
